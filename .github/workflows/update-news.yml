@@ -2,6 +2,8 @@ name: Update news
 
 on:
   workflow_dispatch:   # adds the "Run workflow" button
+  schedule:
+    - cron: "17 0 * * *"
 
 permissions:
   contents: write
