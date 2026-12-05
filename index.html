@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daily Learning (Sample)</title>
+<title>Daily Learning</title>
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--text:#1d2329;--muted:#5f6b76;--accent:#0f6e64;--line:#e3e0d8}
 @media(prefers-color-scheme:dark){:root{--bg:#14171a;--card:#1d2226;--text:#e8eaec;--muted:#9ba5ae;--accent:#4cc3b3;--line:#30363c}}
@@ -26,37 +26,51 @@ h4{margin:14px 0 2px;font-size:.95rem}
 p{margin:4px 0}
 summary{cursor:pointer;color:var(--accent);font-weight:600;padding:8px 0}
 a{color:var(--accent)}
+.short .body{padding:10px 14px}
+.row{display:flex;gap:12px;align-items:flex-start}
+.row img{width:72px;height:72px;object-fit:cover;border-radius:8px;flex:none}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend{font-weight:600;padding:0}
+label{display:block;padding:8px 0;cursor:pointer}
+.feedback{font-weight:600;min-height:1.6em}
+#timer{font-size:2rem;font-weight:700;margin:8px 0}
 </style>
 </head>
 <body>
 <main>
   <h1>Daily Learning</h1>
   <p class="muted" id="date"></p>
-  <p class="notice">Sample page: every story below is made up, to test the design.</p>
-
-  <h2>Today's news</h2>
+  <h2>Latest news</h2>
+  <p class="muted" id="updated"></p>
   <div class="filters" id="filters"></div>
   <div id="news"></div>
 
-  <h2>Learn something new</h2>
+  <p class="notice">Everything below is dummy sample content, not based on today's news.</p>
+
+  <h2>Learn something new (sample)</h2>
   <div id="topics"></div>
+
+  <h2>Quick quiz (sample)</h2>
+  <article><div class="body">
+    <div id="quiz"></div>
+    <p class="feedback" id="score" aria-live="polite"></p>
+    <button id="retry">Try again</button>
+  </div></article>
+
+  <h2>2-minute speaking task (sample)</h2>
+  <article><div class="body">
+    <p><strong>Explain network effects to someone who has never studied business.</strong></p>
+    <ol><li>What does it mean?</li><li>Give one example.</li><li>Why do companies want it?</li><li>What is one limit?</li></ol>
+    <div id="timer" role="timer">2:00</div>
+    <button id="start">Start</button> <button id="reset">Reset</button>
+    <p class="muted">Record yourself on your phone while the timer runs.</p>
+  </div></article>
+
+  <h2>3 English expressions (sample)</h2>
+  <div id="expressions"></div>
 </main>
 
 <script>
-// DUMMY DATA: later, real news will replace these two lists.
-// Order: category, headline, what happened, background, term, meaning, why it matters
-const news = [
- ["India","Sample City opens a new metro line","A made-up city started a 20 km metro line.","The city has had heavy road traffic for years.","Public transport","Shared travel such as buses and trains.","Faster travel can help workers and businesses."],
- ["India","Demo State plans solar panels for schools","A made-up state announced solar panels for 500 schools.","Many schools face power cuts.","Renewable energy","Energy from sources that do not run out, like sunlight.","It can cut costs and keep classes running."],
- ["India","Sample ministry tests a farm price app","A pretend app will show daily crop prices.","Farmers often do not know prices in other markets.","Price discovery","How buyers and sellers arrive at a price.","Better information can help farmers bargain."],
- ["World","Two fictional countries sign a trade deal","Northland and Southland agreed to lower import taxes.","They had talked for three years.","Tariff","A tax on imported goods.","Goods may become cheaper, but local firms face more competition."],
- ["World","Demo nations agree on a river cleanup","Three invented countries will clean a shared river.","Factory waste has polluted the water.","Treaty","A formal agreement between countries.","Shared problems often need shared action."],
- ["Business","ExampleMart buys a small delivery firm","A made-up retailer bought a delivery company.","Customers want faster delivery.","Acquisition","When one company buys another.","Owning delivery gives more control over service."],
- ["Business","Sample Motors reports higher profit","A pretend carmaker earned more this quarter.","Demand rose and material costs fell.","Profit margin","The share of sales left as profit.","It shows how efficiently a company earns money."],
- ["Business","DemoBank starts a student account","A fictional bank launched a zero-fee account.","Banks compete to win young customers early.","Customer lifetime value","Expected value from a customer over many years.","A free product today can bring income later."],
- ["Tech","TestPhone adds offline translation","An invented phone can translate without internet.","Smaller AI models now fit on phones.","On-device AI","AI that runs on your own device.","It can be faster and more private."],
- ["Tech","SampleSoft fixes a security flaw","A pretend company released an urgent update.","Researchers found a weakness in its app.","Patch","A software update that fixes a problem.","Updating apps helps keep your data safe."]
-];
 // Order: title, simple explanation, example, question
 const topics = [
  ["Network effects","A product becomes more useful as more people use it.","A messaging app is more useful when your friends are on it.","Which app would you find hard to leave, and why?"],
@@ -64,37 +78,30 @@ const topics = [
  ["API","A set of rules that lets two programs talk to each other.","A weather app asks a weather service for today's forecast.","Which apps you use might depend on APIs?"]
 ];
 
-const colors = {India:"#c8702a",World:"#2d6fa8",Business:"#3d7d4f",Tech:"#6a56a5"};
-// Placeholder picture drawn by the code, so it works without internet
-const picture = c => "data:image/svg+xml," + encodeURIComponent(
- `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220"><rect width="640" height="220" fill="${colors[c]}"/><text x="320" y="118" fill="white" font-family="sans-serif" font-size="26" text-anchor="middle">${c} image placeholder</text></svg>`);
-
 document.getElementById("date").textContent =
   new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 
+// Real headlines come from news.json
+let stories = [];
 function showNews(filter){
-  document.getElementById("news").innerHTML = news
-    .filter(n => filter === "All" || n[0] === filter)
-    .map(([c,title,what,background,term,meaning,why]) => `
-    <article>
-      <img src="${picture(c)}" alt="${c} placeholder image">
-      <div class="body">
-        <span class="tag">${c}</span>
-        <h3>${title}</h3>
-        <h4>What happened</h4><p>${what}</p>
-        <details>
-          <summary>Understand it</summary>
-          <h4>Background</h4><p>${background}</p>
-          <h4>Key term</h4><p><strong>${term}:</strong> ${meaning}</p>
-          <h4>Why it matters</h4><p>${why}</p>
-          <p><a href="https://example.com" target="_blank" rel="noopener">Source (dummy link)</a></p>
-        </details>
-      </div>
-    </article>`).join("");
+  const box = document.getElementById("news");
+  box.textContent = "";
+  const list = stories.filter(s => filter === "All" || s.category === filter);
+  if (!list.length) box.textContent = "No stories to show here yet.";
+  list.forEach(s => {
+    const card = document.createElement("article");
+    card.innerHTML = '<div class="body"><span class="tag"></span><h3></h3><p class="muted"></p><a target="_blank" rel="noopener">Read the full story</a></div>';
+    card.querySelector(".tag").textContent = s.category;
+    card.querySelector("h3").textContent = s.title;
+    card.querySelector("p").textContent = s.source + " · " + when(s.date);
+    if (/^https?:/.test(s.link)) card.querySelector("a").href = s.link;
+    box.appendChild(card);
+  });
 }
+const when = d => new Date(d).toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
 
 const filters = document.getElementById("filters");
-["All",...Object.keys(colors)].forEach(name => {
+["All","India","World","Business","Tech"].forEach(name => {
   const b = document.createElement("button");
   b.textContent = name;
   b.setAttribute("aria-pressed", name === "All");
@@ -104,7 +111,15 @@ const filters = document.getElementById("filters");
   };
   filters.appendChild(b);
 });
-showNews("All");
+
+fetch("news.json", {cache:"no-store"})
+  .then(r => { if (!r.ok) throw new Error(); return r.json(); })
+  .then(data => {
+    stories = data.stories;
+    document.getElementById("updated").textContent = "Last updated: " + when(data.updated);
+    showNews("All");
+  })
+  .catch(() => document.getElementById("news").textContent = "News not loaded yet. Run the Update news workflow, then refresh.");
 
 document.getElementById("topics").innerHTML = topics.map(([t,what,example,q]) => `
   <article><div class="body">
@@ -112,6 +127,61 @@ document.getElementById("topics").innerHTML = topics.map(([t,what,example,q]) =>
     <h4>Example</h4><p>${example}</p>
     <h4>Think about it</h4><p>${q}</p>
   </div></article>`).join("");
+
+// Quiz: question, options, position of the correct option (counting from 0)
+const quiz = [
+ ["What is a network effect?",["A faster internet connection","A product gaining value as more people use it","A company hiring more staff"],1],
+ ["What is a tariff?",["A tax on imported goods","A type of bank account","A software update"],0],
+ ["What is an acquisition?",["Launching a new product","Cutting prices","One company buying another"],2]
+];
+function showQuiz(){
+  document.getElementById("score").textContent = "";
+  document.getElementById("quiz").innerHTML = quiz.map(([q,options],i) => `
+    <fieldset><legend>${i+1}. ${q}</legend>
+      ${options.map((o,j) => `<label><input type="radio" name="q${i}" value="${j}"> ${o}</label>`).join("")}
+      <p class="feedback" id="f${i}" aria-live="polite"></p>
+    </fieldset>`).join("");
+}
+document.getElementById("quiz").onchange = e => {
+  const i = Number(e.target.name.slice(1));
+  const [,options,answer] = quiz[i];
+  document.getElementById("f"+i).textContent =
+    Number(e.target.value) === answer ? "Correct" : "Not quite. Answer: " + options[answer];
+  e.target.closest("fieldset").disabled = true;
+  const done = document.querySelectorAll("#quiz fieldset:disabled");
+  if (done.length === quiz.length) {
+    const right = quiz.filter((q,k) => document.querySelector(`input[name="q${k}"]:checked`).value == q[2]).length;
+    document.getElementById("score").textContent = `Your score: ${right}/${quiz.length}`;
+  }
+};
+document.getElementById("retry").onclick = showQuiz;
+showQuiz();
+
+// Speaking timer
+let left = 120, tick = null;
+const draw = () => document.getElementById("timer").textContent =
+  left ? `${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}` : "Time's up";
+const stop = () => { clearInterval(tick); tick = null; };
+document.getElementById("start").onclick = () => {
+  if (tick) return;
+  if (!left) left = 120;
+  const end = Date.now() + left*1000;
+  draw();
+  tick = setInterval(() => {
+    left = Math.max(0, Math.ceil((end - Date.now())/1000));
+    draw();
+    if (!left) stop();
+  }, 250);
+};
+document.getElementById("reset").onclick = () => { stop(); left = 120; draw(); };
+
+const expressions = [
+ ["Monetary tightening","Making borrowing more expensive to control inflation.","Monetary tightening can slow new investment."],
+ ["Purchasing power","How much your money can buy.","High inflation reduces purchasing power."],
+ ["Competitive advantage","Something that helps a business do better than rivals.","A strong network can be a competitive advantage."]
+];
+document.getElementById("expressions").innerHTML = expressions.map(([w,m,s]) => `
+  <article><div class="body"><h3>${w}</h3><p>${m}</p><p class="muted">Example: ${s}</p></div></article>`).join("");
 </script>
 </body>
 </html>
