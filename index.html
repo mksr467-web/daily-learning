@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Learning (Sample)</title>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--text:#1d2329;--muted:#5f6b76;--accent:#0f6e64;--line:#e3e0d8}
+@media(prefers-color-scheme:dark){:root{--bg:#14171a;--card:#1d2226;--text:#e8eaec;--muted:#9ba5ae;--accent:#4cc3b3;--line:#30363c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:16px}
+h1{margin:8px 0 0;font-size:1.8rem}
+h2{margin:32px 0 12px;font-size:1.25rem}
+.muted{color:var(--muted)}
+.notice{border:1px dashed var(--accent);border-radius:8px;padding:8px 12px;font-size:.9rem}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+button{font:inherit;padding:6px 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:16px}
+article img{width:100%;display:block}
+.body{padding:14px 16px}
+.tag{color:var(--accent);font-size:.8rem;font-weight:700;text-transform:uppercase}
+h3{margin:4px 0 8px;font-size:1.1rem;line-height:1.4}
+h4{margin:14px 0 2px;font-size:.95rem}
+p{margin:4px 0}
+summary{cursor:pointer;color:var(--accent);font-weight:600;padding:8px 0}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Daily Learning</h1>
+  <p class="muted" id="date"></p>
+  <p class="notice">Sample page: every story below is made up, to test the design.</p>
+
+  <h2>Today's news</h2>
+  <div class="filters" id="filters"></div>
+  <div id="news"></div>
+
+  <h2>Learn something new</h2>
+  <div id="topics"></div>
+</main>
+
+<script>
+// DUMMY DATA: later, real news will replace these two lists.
+// Order: category, headline, what happened, background, term, meaning, why it matters
+const news = [
+ ["India","Sample City opens a new metro line","A made-up city started a 20 km metro line.","The city has had heavy road traffic for years.","Public transport","Shared travel such as buses and trains.","Faster travel can help workers and businesses."],
+ ["India","Demo State plans solar panels for schools","A made-up state announced solar panels for 500 schools.","Many schools face power cuts.","Renewable energy","Energy from sources that do not run out, like sunlight.","It can cut costs and keep classes running."],
+ ["India","Sample ministry tests a farm price app","A pretend app will show daily crop prices.","Farmers often do not know prices in other markets.","Price discovery","How buyers and sellers arrive at a price.","Better information can help farmers bargain."],
+ ["World","Two fictional countries sign a trade deal","Northland and Southland agreed to lower import taxes.","They had talked for three years.","Tariff","A tax on imported goods.","Goods may become cheaper, but local firms face more competition."],
+ ["World","Demo nations agree on a river cleanup","Three invented countries will clean a shared river.","Factory waste has polluted the water.","Treaty","A formal agreement between countries.","Shared problems often need shared action."],
+ ["Business","ExampleMart buys a small delivery firm","A made-up retailer bought a delivery company.","Customers want faster delivery.","Acquisition","When one company buys another.","Owning delivery gives more control over service."],
+ ["Business","Sample Motors reports higher profit","A pretend carmaker earned more this quarter.","Demand rose and material costs fell.","Profit margin","The share of sales left as profit.","It shows how efficiently a company earns money."],
+ ["Business","DemoBank starts a student account","A fictional bank launched a zero-fee account.","Banks compete to win young customers early.","Customer lifetime value","Expected value from a customer over many years.","A free product today can bring income later."],
+ ["Tech","TestPhone adds offline translation","An invented phone can translate without internet.","Smaller AI models now fit on phones.","On-device AI","AI that runs on your own device.","It can be faster and more private."],
+ ["Tech","SampleSoft fixes a security flaw","A pretend company released an urgent update.","Researchers found a weakness in its app.","Patch","A software update that fixes a problem.","Updating apps helps keep your data safe."]
+];
+// Order: title, simple explanation, example, question
+const topics = [
+ ["Network effects","A product becomes more useful as more people use it.","A messaging app is more useful when your friends are on it.","Which app would you find hard to leave, and why?"],
+ ["Opportunity cost","What you give up when you choose one option over another.","An hour of scrolling is an hour not spent studying.","What did your last big choice cost you?"],
+ ["API","A set of rules that lets two programs talk to each other.","A weather app asks a weather service for today's forecast.","Which apps you use might depend on APIs?"]
+];
+
+const colors = {India:"#c8702a",World:"#2d6fa8",Business:"#3d7d4f",Tech:"#6a56a5"};
+// Placeholder picture drawn by the code, so it works without internet
+const picture = c => "data:image/svg+xml," + encodeURIComponent(
+ `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220"><rect width="640" height="220" fill="${colors[c]}"/><text x="320" y="118" fill="white" font-family="sans-serif" font-size="26" text-anchor="middle">${c} image placeholder</text></svg>`);
+
+document.getElementById("date").textContent =
+  new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+
+function showNews(filter){
+  document.getElementById("news").innerHTML = news
+    .filter(n => filter === "All" || n[0] === filter)
+    .map(([c,title,what,background,term,meaning,why]) => `
+    <article>
+      <img src="${picture(c)}" alt="${c} placeholder image">
+      <div class="body">
+        <span class="tag">${c}</span>
+        <h3>${title}</h3>
+        <h4>What happened</h4><p>${what}</p>
+        <details>
+          <summary>Understand it</summary>
+          <h4>Background</h4><p>${background}</p>
+          <h4>Key term</h4><p><strong>${term}:</strong> ${meaning}</p>
+          <h4>Why it matters</h4><p>${why}</p>
+          <p><a href="https://example.com" target="_blank" rel="noopener">Source (dummy link)</a></p>
+        </details>
+      </div>
+    </article>`).join("");
+}
+
+const filters = document.getElementById("filters");
+["All",...Object.keys(colors)].forEach(name => {
+  const b = document.createElement("button");
+  b.textContent = name;
+  b.setAttribute("aria-pressed", name === "All");
+  b.onclick = () => {
+    filters.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    showNews(name);
+  };
+  filters.appendChild(b);
+});
+showNews("All");
+
+document.getElementById("topics").innerHTML = topics.map(([t,what,example,q]) => `
+  <article><div class="body">
+    <h3>${t}</h3><p>${what}</p>
+    <h4>Example</h4><p>${example}</p>
+    <h4>Think about it</h4><p>${q}</p>
+  </div></article>`).join("");
+</script>
+</body>
+</html>
