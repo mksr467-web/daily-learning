@@ -45,28 +45,28 @@ label{display:block;padding:8px 0;cursor:pointer}
   <div class="filters" id="filters"></div>
   <div id="news"></div>
 
-  <p class="notice">Everything below is dummy sample content, not based on today's news.</p>
+  <p class="notice" id="note">Showing sample content.</p>
 
-  <h2>Learn something new (sample)</h2>
+  <h2>Learn something new</h2>
   <div id="topics"></div>
 
-  <h2>Quick quiz (sample)</h2>
+  <h2>Quick quiz</h2>
   <article><div class="body">
     <div id="quiz"></div>
     <p class="feedback" id="score" aria-live="polite"></p>
     <button id="retry">Try again</button>
   </div></article>
 
-  <h2>2-minute speaking task (sample)</h2>
+  <h2>2-minute speaking task</h2>
   <article><div class="body">
-    <p><strong>Explain network effects to someone who has never studied business.</strong></p>
-    <ol><li>What does it mean?</li><li>Give one example.</li><li>Why do companies want it?</li><li>What is one limit?</li></ol>
+    <p><strong id="task">Explain network effects to someone who has never studied business.</strong></p>
+    <ol id="points"><li>What does it mean?</li><li>Give one example.</li><li>Why do companies want it?</li><li>What is one limit?</li></ol>
     <div id="timer" role="timer">2:00</div>
     <button id="start">Start</button> <button id="reset">Reset</button>
     <p class="muted">Record yourself on your phone while the timer runs.</p>
   </div></article>
 
-  <h2>3 English expressions (sample)</h2>
+  <h2>3 English expressions</h2>
   <div id="expressions"></div>
 </main>
 
@@ -121,15 +121,16 @@ fetch("news.json", {cache:"no-store"})
   })
   .catch(() => document.getElementById("news").textContent = "News not loaded yet. Run the Update news workflow, then refresh.");
 
-document.getElementById("topics").innerHTML = topics.map(([t,what,example,q]) => `
+const showTopics = list => document.getElementById("topics").innerHTML = list.map(([t,what,example,q]) => `
   <article><div class="body">
     <h3>${t}</h3><p>${what}</p>
     <h4>Example</h4><p>${example}</p>
     <h4>Think about it</h4><p>${q}</p>
   </div></article>`).join("");
+showTopics(topics);
 
 // Quiz: question, options, position of the correct option (counting from 0)
-const quiz = [
+let quiz = [
  ["What is a network effect?",["A faster internet connection","A product gaining value as more people use it","A company hiring more staff"],1],
  ["What is a tariff?",["A tax on imported goods","A type of bank account","A software update"],0],
  ["What is an acquisition?",["Launching a new product","Cutting prices","One company buying another"],2]
@@ -175,13 +176,33 @@ document.getElementById("start").onclick = () => {
 };
 document.getElementById("reset").onclick = () => { stop(); left = 120; draw(); };
 
-const expressions = [
+let expressions = [
  ["Monetary tightening","Making borrowing more expensive to control inflation.","Monetary tightening can slow new investment."],
  ["Purchasing power","How much your money can buy.","High inflation reduces purchasing power."],
  ["Competitive advantage","Something that helps a business do better than rivals.","A strong network can be a competitive advantage."]
 ];
-document.getElementById("expressions").innerHTML = expressions.map(([w,m,s]) => `
+const showExpressions = () => document.getElementById("expressions").innerHTML = expressions.map(([w,m,s]) => `
   <article><div class="body"><h3>${w}</h3><p>${m}</p><p class="muted">Example: ${s}</p></div></article>`).join("");
+showExpressions();
+
+// Replace the samples with the AI-written content, if it exists
+const clean = (key, v) => typeof v === "string"
+  ? v.replace(/&/g,"and").replace(/</g,"‹").replace(/>/g,"›").replace(/"/g,"”") : v;
+fetch("content.json", {cache:"no-store"})
+  .then(r => { if (!r.ok) throw new Error(); return r.text(); })
+  .then(text => {
+    const c = JSON.parse(text, clean);
+    showTopics(c.topics.map(t => [t.title,t.explanation,t.example,t.question]));
+    quiz = c.quiz.map(q => [q.question,q.options,q.answer]);
+    showQuiz();
+    document.getElementById("task").textContent = c.speaking.task;
+    document.getElementById("points").innerHTML = c.speaking.points.map(p => `<li>${p}</li>`).join("");
+    expressions = c.expressions.map(e => [e.phrase,e.meaning,e.sentence]);
+    showExpressions();
+    document.getElementById("note").textContent =
+      "Written by AI for " + c.date + ". It can make mistakes, so check important facts.";
+  })
+  .catch(() => {});
 </script>
 </body>
 </html>
