@@ -1,0 +1,84 @@
+{
+  "topics": [
+    {
+      "title": "Network Effects",
+      "explanation": "A phenomenon where a product or service gains additional value as more people use it. This creates a strong competitive advantage for market leaders.",
+      "example": "A telephone network is useless if only one person owns a phone. As millions join, the value of the network grows exponentially.",
+      "question": "Why do network effects act as a barrier to entry for new competitors?"
+    },
+    {
+      "title": "Opportunity Cost",
+      "explanation": "The loss of potential gain from other alternatives when one alternative is chosen. In business and economics, every decision has a hidden cost equal to the next best choice given up.",
+      "example": "If a company uses its warehouse to store shoes, the opportunity cost is the rental income it could have made by storing electronics instead.",
+      "question": "How does factoring in opportunity cost change how managers evaluate a project?"
+    },
+    {
+      "title": "Minimum Viable Product (MVP)",
+      "explanation": "A version of a new product with just enough features to be usable by early customers who can then provide feedback for future product development.",
+      "example": "Launching a basic landing page with a sign-up button to test demand for an app before writing any actual software code.",
+      "question": "What is the primary risk of skipping the MVP phase in product management?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does a network effect primarily increase for a product as more users join?",
+      "options": [
+        "Production costs",
+        "Value to users",
+        "Tax obligations"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "In economics and business, what is opportunity cost?",
+      "options": [
+        "The total money spent on a project",
+        "The value of the next best alternative given up",
+        "The profit margin of a product"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the main goal of creating a Minimum Viable Product (MVP)?",
+      "options": [
+        "To maximize initial marketing revenue",
+        "To test product demand with minimal effort and cost",
+        "To build the final, perfect version immediately"
+      ],
+      "answer": 1
+    }
+  ],
+  "speaking": {
+    "task": "Imagine you are launching a new food delivery app. Explain to your investors how you will use an MVP to test the market, how network effects will help you grow, and what opportunity costs you are giving up by choosing this market over another.",
+    "points": [
+      "Define your MVP features clearly",
+      "Explain how drivers and customers create network effects",
+      "Identify at least one specific opportunity cost",
+      "Maintain a professional and persuasive tone for about 2 minutes"
+    ]
+  },
+  "expressions": [
+    {
+      "phrase": "Low-hanging fruit",
+      "meaning": "Easily achievable targets or objectives that should be addressed first.",
+      "sentence": "We should focus on the low-hanging fruit by selling to our existing customers before targeting a new market."
+    },
+    {
+      "phrase": "Burn rate",
+      "meaning": "The rate at which a company spends its existing venture capital before generating positive cash flow.",
+      "-meaning": "The rate at which a company spends money.",
+      "sentence": "If we do not cut unnecessary expenses, our monthly burn rate will deplete our funds in six months."
+    },
+    {
+      "phrase": "Core competency",
+      "meaning": "A defining capability or advantage that gives a business a competitive edge.",
+      "sentence": "Software development is our core competency, so we decided to outsource our customer support."
+    }
+  ],
+  "date": "2026-12-05",
+  "past_topics": [
+    "Network Effects",
+    "Opportunity Cost",
+    "Minimum Viable Product (MVP)"
+  ]
+}
