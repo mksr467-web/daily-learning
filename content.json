@@ -1,84 +1,86 @@
 {
   "topics": [
     {
-      "title": "Network Effects",
-      "explanation": "A phenomenon where a product or service gains additional value as more people use it. This creates a strong competitive advantage for market leaders.",
-      "example": "A telephone network is useless if only one person owns a phone. As millions join, the value of the network grows exponentially.",
-      "question": "Why do network effects act as a barrier to entry for new competitors?"
+      "title": "Core Competence",
+      "explanation": "A core competence is a unique strength, skill, or resource that a company does exceptionally well, giving it a lasting competitive advantage over rivals.",
+      "example": "Apple's core competence is the seamless integration of hardware, software, and design.",
+      "question": "How does a core competence differ from a standard business activity?"
     },
     {
-      "title": "Opportunity Cost",
-      "explanation": "The loss of potential gain from other alternatives when one alternative is chosen. In business and economics, every decision has a hidden cost equal to the next best choice given up.",
-      "example": "If a company uses its warehouse to store shoes, the opportunity cost is the rental income it could have made by storing electronics instead.",
-      "question": "How does factoring in opportunity cost change how managers evaluate a project?"
+      "title": "Disruptive Innovation",
+      "explanation": "A process by which a smaller company with fewer resources successfully challenges established incumbent businesses by targeting overlooked customer segments.",
+      "example": "Netflix started by mailing DVDs to a niche market, eventually disrupting traditional video rental stores like Blockbuster.",
+      "question": "Why do large incumbent companies often fail to respond to disruptive innovations?"
     },
     {
-      "title": "Minimum Viable Product (MVP)",
-      "explanation": "A version of a new product with just enough features to be usable by early customers who can then provide feedback for future product development.",
-      "example": "Launching a basic landing page with a sign-up button to test demand for an app before writing any actual software code.",
-      "question": "What is the primary risk of skipping the MVP phase in product management?"
+      "title": "Price Elasticity of Demand",
+      "explanation": "An economic measure of how sensitive the demand for a good or service is to a change in its price.",
+      "example": "Prescription medication has low price elasticity because people need it regardless of price changes, unlike luxury vacations.",
+      "question": "What makes a product's demand inelastic?"
     }
   ],
   "quiz": [
     {
-      "question": "What does a network effect primarily increase for a product as more users join?",
+      "question": "What is the primary characteristic of a core competence?",
       "options": [
-        "Production costs",
-        "Value to users",
-        "Tax obligations"
+        "It is easily outsourced to third-party vendors.",
+        "It provides a lasting competitive advantage.",
+        "It focuses entirely on reducing short-term costs."
       ],
       "answer": 1
     },
     {
-      "question": "In economics and business, what is opportunity cost?",
+      "question": "In disruptive innovation, who do smaller companies typically target first?",
       "options": [
-        "The total money spent on a project",
-        "The value of the next best alternative given up",
-        "The profit margin of a product"
+        "The highest-paying premium customers",
+        "Overlooked or underserved market segments",
+        "Government regulatory agencies"
       ],
       "answer": 1
     },
     {
-      "question": "What is the main goal of creating a Minimum Viable Product (MVP)?",
+      "question": "If a product has elastic demand, what happens when the price increases?",
       "options": [
-        "To maximize initial marketing revenue",
-        "To test product demand with minimal effort and cost",
-        "To build the final, perfect version immediately"
+        "Demand drops significantly",
+        "Demand stays exactly the same",
+        "Demand increases rapidly"
       ],
-      "answer": 1
+      "answer": 0
     }
   ],
   "speaking": {
-    "task": "Imagine you are launching a new food delivery app. Explain to your investors how you will use an MVP to test the market, how network effects will help you grow, and what opportunity costs you are giving up by choosing this market over another.",
+    "task": "Choose a well-known company and describe one of its core competences. Explain how this competence helps the company defend against competitors, and discuss whether it is vulnerable to any disruptive innovations in the future. Speak for about 2 minutes.",
     "points": [
-      "Define your MVP features clearly",
-      "Explain how drivers and customers create network effects",
-      "Identify at least one specific opportunity cost",
-      "Maintain a professional and persuasive tone for about 2 minutes"
+      "Name the company and clearly state its core competence.",
+      "Explain how this strength creates value for customers.",
+      "Describe a potential disruptive threat to this business.",
+      "Conclude with your recommendation for how the company should protect its position."
     ]
   },
   "expressions": [
     {
-      "phrase": "Low-hanging fruit",
-      "meaning": "Easily achievable targets or objectives that should be addressed first.",
-      "sentence": "We should focus on the low-hanging fruit by selling to our existing customers before targeting a new market."
-    },
-    {
-      "phrase": "Burn rate",
-      "meaning": "The rate at which a company spends its existing venture capital before generating positive cash flow.",
-      "-meaning": "The rate at which a company spends money.",
-      "sentence": "If we do not cut unnecessary expenses, our monthly burn rate will deplete our funds in six months."
-    },
-    {
       "phrase": "Core competency",
-      "meaning": "A defining capability or advantage that gives a business a competitive edge.",
-      "sentence": "Software development is our core competency, so we decided to outsource our customer support."
+      "meaning": "A defining capability that provides a competitive edge.",
+      "sentence": "Software development is the core competency of our technology firm."
+    },
+    {
+      "phrase": "Barrier to entry",
+      "meaning": "An obstacle that makes it difficult for new competitors to enter a market.",
+      "sentence": "High setup costs create a massive barrier to entry in the airline industry."
+    },
+    {
+      "phrase": "Price point",
+      "meaning": "The specific price at which a product is sold to the market.",
+      "sentence": "We need to find the right price point for our new budget smartphone."
     }
   ],
-  "date": "2026-12-05",
+  "date": "2026-12-08",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
-    "Minimum Viable Product (MVP)"
+    "Minimum Viable Product (MVP)",
+    "Core Competence",
+    "Disruptive Innovation",
+    "Price Elasticity of Demand"
   ]
 }
