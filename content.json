@@ -1,86 +1,89 @@
 {
   "topics": [
     {
-      "title": "Core Competence",
-      "explanation": "A core competence is a unique strength, skill, or resource that a company does exceptionally well, giving it a lasting competitive advantage over rivals.",
-      "example": "Apple's core competence is the seamless integration of hardware, software, and design.",
-      "question": "How does a core competence differ from a standard business activity?"
+      "title": "SWOT Analysis",
+      "explanation": "A strategic planning tool used to identify an organization's internal Strengths and Weaknesses, alongside external Opportunities and Threats.",
+      "example": "A coffee shop identifies its strong brand loyalty as a strength, high rent as a weakness, the rise of remote work as an opportunity for office deliveries, and a new competitor opening next door as a threat.",
+      "question": "Which of the following elements of a SWOT analysis are considered external factors?"
     },
     {
-      "title": "Disruptive Innovation",
-      "explanation": "A process by which a smaller company with fewer resources successfully challenges established incumbent businesses by targeting overlooked customer segments.",
-      "example": "Netflix started by mailing DVDs to a niche market, eventually disrupting traditional video rental stores like Blockbuster.",
-      "question": "Why do large incumbent companies often fail to respond to disruptive innovations?"
+      "title": "Economies of Scale",
+      "explanation": "The cost advantage that arises with increased output of a product. As production volume goes up, the fixed costs are spread over more units, lowering the cost per unit.",
+      "example": "A factory that produces 10,000 shoes has a much higher cost per shoe than a factory producing 1,000,000 shoes because fixed machinery costs are distributed widely.",
+      "question": "What is the primary financial benefit of achieving economies of scale?"
     },
     {
-      "title": "Price Elasticity of Demand",
-      "explanation": "An economic measure of how sensitive the demand for a good or service is to a change in its price.",
-      "example": "Prescription medication has low price elasticity because people need it regardless of price changes, unlike luxury vacations.",
-      "question": "What makes a product's demand inelastic?"
+      "title": "Agile Methodology",
+      "explanation": "A project management approach that breaks down large projects into smaller, manageable cycles called iterations or sprints, emphasizing continuous improvement and fast feedback.",
+      "example": "A software team releases a basic version of a new app feature every two weeks, collects user feedback, and makes changes in the next two-week cycle.",
+      "question": "How does the Agile methodology handle project execution and delivery?"
     }
   ],
   "quiz": [
     {
-      "question": "What is the primary characteristic of a core competence?",
+      "question": "In a SWOT analysis, what does the letter 'W' stand for?",
       "options": [
-        "It is easily outsourced to third-party vendors.",
-        "It provides a lasting competitive advantage.",
-        "It focuses entirely on reducing short-term costs."
+        "Workforce",
+        "Weaknesses",
+        "Warranties"
       ],
       "answer": 1
     },
     {
-      "question": "In disruptive innovation, who do smaller companies typically target first?",
+      "question": "What happens to the cost per unit when a company achieves economies of scale?",
       "options": [
-        "The highest-paying premium customers",
-        "Overlooked or underserved market segments",
-        "Government regulatory agencies"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "If a product has elastic demand, what happens when the price increases?",
-      "options": [
-        "Demand drops significantly",
-        "Demand stays exactly the same",
-        "Demand increases rapidly"
+        "It decreases",
+        "It increases",
+        "It stays the same"
       ],
       "answer": 0
+    },
+    {
+      "question": "What is a key characteristic of the Agile methodology?",
+      "options": [
+        "Long planning phases without testing",
+        "Fixed end goals that never change",
+        "Short cycles and continuous feedback"
+      ],
+      "answer": 2
     }
   ],
   "speaking": {
-    "task": "Choose a well-known company and describe one of its core competences. Explain how this competence helps the company defend against competitors, and discuss whether it is vulnerable to any disruptive innovations in the future. Speak for about 2 minutes.",
+    "task": "Imagine you are a consultant presenting to a traditional retail company. Explain how they can use a SWOT analysis to find new opportunities, how they can build economies of scale to lower costs, and why they should adopt Agile methods to manage digital projects faster.",
     "points": [
-      "Name the company and clearly state its core competence.",
-      "Explain how this strength creates value for customers.",
-      "Describe a potential disruptive threat to this business.",
-      "Conclude with your recommendation for how the company should protect its position."
+      "Clearly distinguish between internal and external SWOT factors.",
+      "Explain how higher production volume reduces per-unit costs.",
+      "Describe the benefit of short project cycles in Agile.",
+      "Keep your delivery structured and persuasive for a two-minute business pitch."
     ]
   },
   "expressions": [
     {
-      "phrase": "Core competency",
-      "meaning": "A defining capability that provides a competitive edge.",
-      "sentence": "Software development is the core competency of our technology firm."
+      "phrase": "Low-hanging fruit",
+      "meaning": "Easily achievable tasks, targets, or opportunities that require minimal effort.",
+      "sentence": "Instead of launching a costly new campaign, let's focus on the low-hanging fruit by emailing our existing customers."
     },
     {
-      "phrase": "Barrier to entry",
-      "meaning": "An obstacle that makes it difficult for new competitors to enter a market.",
-      "sentence": "High setup costs create a massive barrier to entry in the airline industry."
+      "phrase": "Bottom line",
+      "meaning": "The final total result, specifically a company's net income or profit.",
+      "sentence": "Implementing the new software will save us time and ultimately improve our bottom line."
     },
     {
-      "phrase": "Price point",
-      "meaning": "The specific price at which a product is sold to the market.",
-      "sentence": "We need to find the right price point for our new budget smartphone."
+      "phrase": "Moving the needle",
+      "meaning": "Making a noticeable, significant difference or progress on a metric or project.",
+      "sentence": "We need strategies that actually move the needle, not just small tweaks that go unnoticed."
     }
   ],
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
     "Minimum Viable Product (MVP)",
     "Core Competence",
     "Disruptive Innovation",
-    "Price Elasticity of Demand"
+    "Price Elasticity of Demand",
+    "SWOT Analysis",
+    "Economies of Scale",
+    "Agile Methodology"
   ]
 }
