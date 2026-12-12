@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "SWOT Analysis",
-      "explanation": "A strategic planning tool used to identify an organization's internal Strengths and Weaknesses, alongside external Opportunities and Threats.",
-      "example": "A coffee shop identifies its strong brand loyalty as a strength, high rent as a weakness, the rise of remote work as an opportunity for office deliveries, and a new competitor opening next door as a threat.",
-      "question": "Which of the following elements of a SWOT analysis are considered external factors?"
+      "title": "The BCG Matrix",
+      "explanation": "A portfolio management framework that helps a company decide how to allocate resources among its different business units or products by classifying them into four categories: Cash Cows, Stars, Question Marks, and Dogs, based on market growth and market share.",
+      "example": "Apple places the iPhone in the 'Star' category because it has a high market share in a fast-growing market, requiring heavy investment while generating high returns.",
+      "question": "Which category in the BCG Matrix represents products with a high market share in a low-growth market that generate steady cash?"
     },
     {
-      "title": "Economies of Scale",
-      "explanation": "The cost advantage that arises with increased output of a product. As production volume goes up, the fixed costs are spread over more units, lowering the cost per unit.",
-      "example": "A factory that produces 10,000 shoes has a much higher cost per shoe than a factory producing 1,000,000 shoes because fixed machinery costs are distributed widely.",
-      "question": "What is the primary financial benefit of achieving economies of scale?"
+      "title": "The Blue Ocean Strategy",
+      "explanation": "A business strategy focused on creating new market space, known as a 'blue ocean,' rather than competing in an existing, crowded industry, known as a 'red ocean.' It emphasizes making the competition irrelevant through value innovation.",
+      "example": "Cirque du Soleil created a blue ocean by combining elements of theater and circus, appealing to adults rather than just children, and eliminating costly animal acts.",
+      "question": "What is the primary goal of a Blue Ocean Strategy?"
     },
     {
-      "title": "Agile Methodology",
-      "explanation": "A project management approach that breaks down large projects into smaller, manageable cycles called iterations or sprints, emphasizing continuous improvement and fast feedback.",
-      "example": "A software team releases a basic version of a new app feature every two weeks, collects user feedback, and makes changes in the next two-week cycle.",
-      "question": "How does the Agile methodology handle project execution and delivery?"
+      "title": "Cannibalization",
+      "explanation": "A reduction in sales volume, sales revenue, or market share of an existing product as a result of the introduction of a new product by the same company.",
+      "example": "When Apple launched the iPad, it took away some potential sales from MacBooks because some consumers chose the tablet instead of the laptop.",
+      "question": "When does product cannibalization typically occur within a company?"
     }
   ],
   "quiz": [
     {
-      "question": "In a SWOT analysis, what does the letter 'W' stand for?",
+      "question": "In the BCG Matrix, how are the four quadrants determined?",
       "options": [
-        "Workforce",
-        "Weaknesses",
-        "Warranties"
+        "By profit margins and employee count",
+        "By market growth rate and relative market share",
+        "By customer satisfaction and production cost"
       ],
       "answer": 1
     },
     {
-      "question": "What happens to the cost per unit when a company achieves economies of scale?",
+      "question": "What does a 'Red Ocean' represent in strategic management?",
       "options": [
-        "It decreases",
-        "It increases",
-        "It stays the same"
+        "A market with intense competition and crowded rivals",
+        "A completely new industry with no existing competitors",
+        "A failing business sector subsidized by the government"
       ],
       "answer": 0
     },
     {
-      "question": "What is a key characteristic of the Agile methodology?",
+      "question": "Why might a company intentionally accept product cannibalization?",
       "options": [
-        "Long planning phases without testing",
-        "Fixed end goals that never change",
-        "Short cycles and continuous feedback"
+        "To intentionally decrease total company revenue",
+        "To capture new customer segments before a competitor does",
+        "To reduce the need for supply chain management"
       ],
-      "answer": 2
+      "answer": 1
     }
   ],
   "speaking": {
-    "task": "Imagine you are a consultant presenting to a traditional retail company. Explain how they can use a SWOT analysis to find new opportunities, how they can build economies of scale to lower costs, and why they should adopt Agile methods to manage digital projects faster.",
+    "task": "Choose a mature product from a well-known company. Apply the BCG Matrix concept to classify it, explain its current market position, discuss whether it is cannibalizing any other company products, and suggest if the company should enter a Blue Ocean Strategy to revive it. Speak for about 2 minutes.",
     "points": [
-      "Clearly distinguish between internal and external SWOT factors.",
-      "Explain how higher production volume reduces per-unit costs.",
-      "Describe the benefit of short project cycles in Agile.",
-      "Keep your delivery structured and persuasive for a two-minute business pitch."
+      "Clearly name the company and the product you selected.",
+      "Explain which BCG Matrix quadrant the product currently belongs to and why.",
+      "Describe any potential cannibalization risks related to this product.",
+      "Propose a brief idea for a Blue Ocean Strategy for this brand."
     ]
   },
   "expressions": [
     {
       "phrase": "Low-hanging fruit",
-      "meaning": "Easily achievable tasks, targets, or opportunities that require minimal effort.",
-      "sentence": "Instead of launching a costly new campaign, let's focus on the low-hanging fruit by emailing our existing customers."
+      "meaning": "The most easily achievable targets, solutions, or gains",
+      "sentence": "Before redesigning the entire app, the product manager decided to fix the low-hanging fruit by correcting simple typo errors in the user interface."
     },
     {
-      "phrase": "Bottom line",
-      "meaning": "The final total result, specifically a company's net income or profit.",
-      "sentence": "Implementing the new software will save us time and ultimately improve our bottom line."
+      "phrase": "Cash cow",
+      "meaning": "A profitable business unit or product that generates a steady stream of income with little need for further investment",
+      "sentence": "The legacy software product became a reliable cash cow, funding the research and development of newer technologies."
     },
     {
-      "phrase": "Moving the needle",
-      "meaning": "Making a noticeable, significant difference or progress on a metric or project.",
-      "sentence": "We need strategies that actually move the needle, not just small tweaks that go unnoticed."
+      "phrase": "Run the numbers",
+      "meaning": "To perform financial calculations or analyze data to see if an idea is viable",
+      "sentence": "Before approving the marketing budget, the finance director asked the analyst to run the numbers on the expected return on investment."
     }
   ],
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -84,6 +84,9 @@
     "Price Elasticity of Demand",
     "SWOT Analysis",
     "Economies of Scale",
-    "Agile Methodology"
+    "Agile Methodology",
+    "The BCG Matrix",
+    "The Blue Ocean Strategy",
+    "Cannibalization"
   ]
 }
