@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The 4Ps of Marketing",
-      "explanation": "A classic framework for product marketing consisting of Product, Price, Place, and Promotion. It helps businesses create a complete marketing strategy to reach target customers.",
-      "example": "A coffee shop decides to launch a new cold brew (Product), sets the price at $4 (Price), sells it both in-store and via a delivery app (Place), and offers a buy-one-get-one-free deal on social media (Promotion).",
-      "question": "How does the 'Place' element influence the overall marketing strategy of a luxury brand?"
+      "title": "The Long Tail",
+      "explanation": "A business strategy where companies sell a high volume of niche items in small quantities, rather than only selling a few popular hit items.",
+      "example": "A bookstore that keeps millions of obscure books in stock online, making steady profit from selling one or two copies of each.",
+      "question": "What is the main advantage of the Long Tail business model?"
     },
     {
-      "title": "Comparative Advantage",
-      "explanation": "An economic principle stating that a country or business can produce a particular good or service at a lower opportunity cost than its competitors, leading to mutually beneficial trade.",
-      "example": "Country A is very good at producing software, while Country B is efficient at making textiles. Even if Country A could make textiles, it focuses on software because its opportunity cost is lower, and both countries trade for mutual gain.",
-      "question": "Why is opportunity cost central to the theory of comparative advantage?"
+      "title": "Monopolistic Competition",
+      "explanation": "A market structure where many companies sell products that are similar but not identical, giving them some control over their own pricing.",
+      "example": "The coffee shop market, where Starbucks, local cafes, and regional chains all sell coffee but differentiate through branding and atmosphere.",
+      "question": "How do companies stand out in monopolistic competition?"
     },
     {
-      "title": "The Ansoff Matrix",
-      "explanation": "A strategic planning tool that provides four growth strategies based on whether products and markets are new or existing: Market Penetration, Market Development, Product Development, and Diversification.",
-      "example": "An established toy company decides to sell its current toys in a completely new international market. This is an example of Market Development.",
-      "question": "What is the highest-risk quadrant of the Ansoff Matrix and why?"
+      "title": "Jobs-to-be-Done (JTBD)",
+      "explanation": "A product management framework stating that customers do not simply buy products; they 'hire' them to make progress in a specific circumstance.",
+      "example": "A person buys a milkshake on their morning commute not because they are hungry, but to stay full and pass the time while driving.",
+      "question": "What does the Jobs-to-be-Done framework focus on instead of traditional customer demographics?"
     }
   ],
   "quiz": [
     {
-      "question": "Which of the following best describes 'Place' in the 4Ps of marketing?",
+      "question": "In the Long Tail model, where does the majority of potential revenue often come from?",
       "options": [
-        "The physical location or distribution channels where customers buy the product",
-        "The market share a company holds against its competitors",
-        "The emotional connection a customer feels with the brand"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "According to comparative advantage, when should two entities engage in trade?",
-      "options": [
-        "When one entity can produce all goods cheaper than the other",
-        "When each entity focuses on producing goods with a lower opportunity cost",
-        "When both entities produce the exact same type of goods"
+        "Selling only top-selling blockbuster items",
+        "The aggregate sales of many niche products",
+        "Raising the prices of popular items"
       ],
       "answer": 1
     },
     {
-      "question": "If a company introduces a completely new product to a completely new market, which Ansoff Matrix strategy are they using?",
+      "question": "What distinguishes monopolistic competition from a pure monopoly?",
       "options": [
-        "Market Penetration",
-        "Product Development",
-        "Diversification"
+        "There are many competitors offering differentiated products",
+        "There is only one seller in the entire market",
+        "All companies sell identical, unbranded commodities"
       ],
-      "answer": 2
+      "answer": 0
+    },
+    {
+      "question": "According to the Jobs-to-be-Done theory, what are customers actually doing when they buy a product?",
+      "options": [
+        "Collecting items based on their personal identity",
+        "Hiring it to solve a specific problem in their lives",
+        "Responding purely to aggressive advertising campaigns"
+      ],
+      "answer": 1
     }
   ],
   "speaking": {
-    "task": "Imagine you are advising the CEO of a local bookstore that is struggling with declining sales. Propose a growth strategy using the Ansoff Matrix and explain how you would adjust the 4Ps of marketing to support this new direction. Speak for about 2 minutes.",
+    "task": "Choose a familiar product you use every week. Explain how it fulfills a specific 'Job-to-be-Done' for you, discuss whether its market is an example of monopolistic competition, and describe if the company uses a Long Tail strategy to reach niche customers.",
     "points": [
-      "Select one of the four quadrants from the Ansoff Matrix for the bookstore.",
-      "Explain the reasoning behind your chosen growth strategy.",
-      "Describe how at least two of the 4Ps (Product, Price, Place, Promotion) will change under this strategy.",
-      "Keep a clear, professional tone suitable for an executive presentation."
+      "Clearly name the product and state its primary 'Job-to-be-Done'.",
+      "Describe the market structure and how the product differentiates from competitors.",
+      "Explain how the company distributes niche offerings, if applicable.",
+      "Conclude with a summary of why this strategy makes the product successful."
     ]
   },
   "expressions": [
     {
-      "phrase": "Go-to-Market Strategy",
-      "meaning": "A plan that helps a company connect with customers and achieve a competitive advantage by launching a product successfully.",
-      "sentence": "The startup developed a strong go-to-market strategy before launching their software app to ensure rapid adoption."
-    },
-    {
-      "phrase": "Bottom Line",
-      "meaning": "A company's net income or total profitability after all expenses have been deducted.",
-      "sentence": "Implementing the new supply chain software significantly improved the company's bottom line this quarter."
-    },
-    {
       "phrase": "Value Proposition",
-      "meaning": "An innovation, service, or feature intended to make a company or product attractive to customers.",
-      "sentence": "Our primary value proposition is offering premium quality goods at a fraction of the traditional retail cost."
+      "meaning": "An innovation, service, or feature intended to make a company's offerings attractive to customers.",
+      "sentence": "Our new software app has a strong value proposition because it saves users at least five hours of manual work every week."
+    },
+    {
+      "phrase": "Barrier to Entry",
+      "meaning": "An obstacle that makes it difficult for a new company to enter a specific market.",
+      "sentence": "High initial setup costs and strict government regulations create a major barrier to entry in the pharmaceutical industry."
+    },
+    {
+      "phrase": "Product Differentiation",
+      "meaning": "The process of distinguishing a product or service from others to make it more attractive to a particular target market.",
+      "sentence": "Through unique design and superior customer service, the brand achieved strong product differentiation against cheaper alternatives."
     }
   ],
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -90,6 +90,9 @@
     "Cannibalization",
     "The 4Ps of Marketing",
     "Comparative Advantage",
-    "The Ansoff Matrix"
+    "The Ansoff Matrix",
+    "The Long Tail",
+    "Monopolistic Competition",
+    "Jobs-to-be-Done (JTBD)"
   ]
 }
