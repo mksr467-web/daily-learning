@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The Long Tail",
-      "explanation": "A business strategy where companies sell a high volume of niche items in small quantities, rather than only selling a few popular hit items.",
-      "example": "A bookstore that keeps millions of obscure books in stock online, making steady profit from selling one or two copies of each.",
-      "question": "What is the main advantage of the Long Tail business model?"
+      "title": "Porter's Five Forces",
+      "explanation": "A framework that helps businesses analyze the competitive intensity and attractiveness of a market by looking at five industry forces: supplier power, buyer power, competitive rivalry, threat of substitution, and threat of new entry.",
+      "example": "A new coffee shop entering a busy downtown area must face strong competitive rivalry from existing cafes and high buyer power because customers can easily choose another shop.",
+      "question": "Which of the five forces examines how easy it is for customers to switch to a different type of product that solves the same problem?"
     },
     {
-      "title": "Monopolistic Competition",
-      "explanation": "A market structure where many companies sell products that are similar but not identical, giving them some control over their own pricing.",
-      "example": "The coffee shop market, where Starbucks, local cafes, and regional chains all sell coffee but differentiate through branding and atmosphere.",
-      "question": "How do companies stand out in monopolistic competition?"
+      "title": "The Pareto Principle",
+      "explanation": "Also known as the 80/20 rule, this concept states that roughly 80 percent of consequences come from 20 percent of the causes in any given situation.",
+      "example": "A software company realizes that 80 percent of its customer complaints come from just 20 percent of its software bugs, helping them prioritize which fixes to make first.",
+      "question": "What does the 80/20 rule primarily help a business manager do?"
     },
     {
-      "title": "Jobs-to-be-Done (JTBD)",
-      "explanation": "A product management framework stating that customers do not simply buy products; they 'hire' them to make progress in a specific circumstance.",
-      "example": "A person buys a milkshake on their morning commute not because they are hungry, but to stay full and pass the time while driving.",
-      "question": "What does the Jobs-to-be-Done framework focus on instead of traditional customer demographics?"
+      "title": "The Diffusion of Innovations",
+      "explanation": "A theory that seeks to explain how, why, and at what rate new ideas and technology spread through cultures, categorizing adopters into innovators, early adopters, early majority, late majority, and laggards.",
+      "example": "When a smartphone brand launches a radically new foldable screen, tech enthusiasts buy it first as innovators, followed by early adopters before the general public catches on.",
+      "question": "Which group of adopters in this theory is known for waiting until a new technology is thoroughly proven and mainstream?"
     }
   ],
   "quiz": [
     {
-      "question": "In the Long Tail model, where does the majority of potential revenue often come from?",
+      "question": "In Porter's Five Forces, what does 'buyer power' refer to?",
       "options": [
-        "Selling only top-selling blockbuster items",
-        "The aggregate sales of many niche products",
-        "Raising the prices of popular items"
+        "The ability of suppliers to raise prices",
+        "The ability of customers to drive down prices or demand better quality",
+        "The threat of new companies entering the market"
       ],
       "answer": 1
     },
     {
-      "question": "What distinguishes monopolistic competition from a pure monopoly?",
+      "question": "If a clothing store finds that 80% of its sales revenue comes from 20% of its clothing lines, which concept applies?",
       "options": [
-        "There are many competitors offering differentiated products",
-        "There is only one seller in the entire market",
-        "All companies sell identical, unbranded commodities"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "According to the Jobs-to-be-Done theory, what are customers actually doing when they buy a product?",
-      "options": [
-        "Collecting items based on their personal identity",
-        "Hiring it to solve a specific problem in their lives",
-        "Responding purely to aggressive advertising campaigns"
+        "Porter's Five Forces",
+        "The Pareto Principle",
+        "The Diffusion of Innovations"
       ],
       "answer": 1
+    },
+    {
+      "question": "According to the Diffusion of Innovations, who are the very last people to adopt a new product or idea?",
+      "options": [
+        "Innovators",
+        "Early Majority",
+        "Laggards"
+      ],
+      "answer": 2
     }
   ],
   "speaking": {
-    "task": "Choose a familiar product you use every week. Explain how it fulfills a specific 'Job-to-be-Done' for you, discuss whether its market is an example of monopolistic competition, and describe if the company uses a Long Tail strategy to reach niche customers.",
+    "task": "Choose a mature industry you know well, such as fast food or traditional banking. Analyze that industry using Porter's Five Forces for one minute, and then explain how the Pareto Principle could help a company in that industry improve its profitability for the second minute.",
     "points": [
-      "Clearly name the product and state its primary 'Job-to-be-Done'.",
-      "Describe the market structure and how the product differentiates from competitors.",
-      "Explain how the company distributes niche offerings, if applicable.",
-      "Conclude with a summary of why this strategy makes the product successful."
+      "Clearly identify the chosen industry and name at least three of Porter's Five Forces affecting it.",
+      "Explain how supplier or buyer power specifically impacts profit margins in this industry.",
+      "Apply the Pareto Principle by guessing which 20% of activities or products drive 80% of the results in this sector.",
+      "Maintain a steady, professional pace and time your delivery to hit the two-minute mark accurately."
     ]
   },
   "expressions": [
     {
-      "phrase": "Value Proposition",
-      "meaning": "An innovation, service, or feature intended to make a company's offerings attractive to customers.",
-      "sentence": "Our new software app has a strong value proposition because it saves users at least five hours of manual work every week."
+      "phrase": "Low-hanging fruit",
+      "meaning": "The easiest tasks, targets, or goals that can be achieved with the least amount of effort.",
+      "sentence": "Before redesigning the entire website, the product manager decided to fix the low-hanging fruit like broken links on the homepage."
     },
     {
-      "phrase": "Barrier to Entry",
-      "meaning": "An obstacle that makes it difficult for a new company to enter a specific market.",
-      "sentence": "High initial setup costs and strict government regulations create a major barrier to entry in the pharmaceutical industry."
+      "phrase": "Core competency",
+      "meaning": "A defining capability or advantage that gives a business a competitive edge in the market.",
+      "sentence": "Data analytics is the main core competency that allows this retail company to outperform its rivals."
     },
     {
-      "phrase": "Product Differentiation",
-      "meaning": "The process of distinguishing a product or service from others to make it more attractive to a particular target market.",
-      "sentence": "Through unique design and superior customer service, the brand achieved strong product differentiation against cheaper alternatives."
+      "phrase": "Top of mind",
+      "meaning": "Being the first brand, product, or idea that comes to a consumer's mind when thinking of a specific category.",
+      "sentence": "Extensive advertising ensures that the soft drink brand remains top of mind during the summer holiday season."
     }
   ],
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -93,6 +93,9 @@
     "The Ansoff Matrix",
     "The Long Tail",
     "Monopolistic Competition",
-    "Jobs-to-be-Done (JTBD)"
+    "Jobs-to-be-Done (JTBD)",
+    "Porter's Five Forces",
+    "The Pareto Principle",
+    "The Diffusion of Innovations"
   ]
 }
