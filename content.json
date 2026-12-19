@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "Porter's Five Forces",
-      "explanation": "A framework that helps businesses analyze the competitive intensity and attractiveness of a market by looking at five industry forces: supplier power, buyer power, competitive rivalry, threat of substitution, and threat of new entry.",
-      "example": "A new coffee shop entering a busy downtown area must face strong competitive rivalry from existing cafes and high buyer power because customers can easily choose another shop.",
-      "question": "Which of the five forces examines how easy it is for customers to switch to a different type of product that solves the same problem?"
+      "title": "The Learning Curve",
+      "explanation": "A concept stating that as a company produces more of a product, its cumulative production experience increases, and the unit cost of production decreases at a predictable rate due to process improvements.",
+      "example": "As an airplane manufacturer builds more jets, the workers become more skilled, tools are optimized, and the time and cost required to build each subsequent jet drop significantly.",
+      "question": "How does accumulated experience directly affect the cost of production according to the learning curve?"
     },
     {
-      "title": "The Pareto Principle",
-      "explanation": "Also known as the 80/20 rule, this concept states that roughly 80 percent of consequences come from 20 percent of the causes in any given situation.",
-      "example": "A software company realizes that 80 percent of its customer complaints come from just 20 percent of its software bugs, helping them prioritize which fixes to make first.",
-      "question": "What does the 80/20 rule primarily help a business manager do?"
+      "title": "The Value Proposition Canvas",
+      "explanation": "A strategic management tool designed to ensure that a product or service is positioned around what the customer actually values and needs by mapping customer tasks against company offerings.",
+      "example": "A ride-sharing app maps out that customers want to avoid parking hassles and need reliable pickup times, and then explicitly designs its feature set to relieve these specific pains.",
+      "question": "What are the two main components that the Value Proposition Canvas connects?"
     },
     {
-      "title": "The Diffusion of Innovations",
-      "explanation": "A theory that seeks to explain how, why, and at what rate new ideas and technology spread through cultures, categorizing adopters into innovators, early adopters, early majority, late majority, and laggards.",
-      "example": "When a smartphone brand launches a radically new foldable screen, tech enthusiasts buy it first as innovators, followed by early adopters before the general public catches on.",
-      "question": "Which group of adopters in this theory is known for waiting until a new technology is thoroughly proven and mainstream?"
+      "title": "Two-Sided Markets",
+      "explanation": "Economic platforms where two distinct user groups provide each other with network benefits, requiring the platform to serve both sides to create overall value.",
+      "example": "A video game console connects game developers with players; more players attract more developers, and more games attract more players.",
+      "question": "Why must a business operating a two-sided market focus on attracting both user groups simultaneously?"
     }
   ],
   "quiz": [
     {
-      "question": "In Porter's Five Forces, what does 'buyer power' refer to?",
+      "question": "What is the primary driver of cost reduction in the learning curve concept?",
       "options": [
-        "The ability of suppliers to raise prices",
-        "The ability of customers to drive down prices or demand better quality",
-        "The threat of new companies entering the market"
+        "Inflation reduction",
+        "Cumulative production experience",
+        "Decreasing labor wages"
       ],
       "answer": 1
     },
     {
-      "question": "If a clothing store finds that 80% of its sales revenue comes from 20% of its clothing lines, which concept applies?",
+      "question": "In the Value Proposition Canvas, what do customer pains represent?",
       "options": [
-        "Porter's Five Forces",
-        "The Pareto Principle",
-        "The Diffusion of Innovations"
+        "The profits made by competitors",
+        "Negative experiences or risks customers face while trying to get a job done",
+        "The total budget of the customer"
       ],
       "answer": 1
     },
     {
-      "question": "According to the Diffusion of Innovations, who are the very last people to adopt a new product or idea?",
+      "question": "Which of the following is a classic example of a two-sided market?",
       "options": [
-        "Innovators",
-        "Early Majority",
-        "Laggards"
+        "A standard grocery store selling branded cereal",
+        "Credit card networks connecting merchants and cardholders",
+        "A local bakery selling bread to walk-in customers"
       ],
-      "answer": 2
+      "answer": 1
     }
   ],
   "speaking": {
-    "task": "Choose a mature industry you know well, such as fast food or traditional banking. Analyze that industry using Porter's Five Forces for one minute, and then explain how the Pareto Principle could help a company in that industry improve its profitability for the second minute.",
+    "task": "Spend two minutes explaining how a new software startup can use the Value Proposition Canvas to ensure product-market fit before writing any code.",
     "points": [
-      "Clearly identify the chosen industry and name at least three of Porter's Five Forces affecting it.",
-      "Explain how supplier or buyer power specifically impacts profit margins in this industry.",
-      "Apply the Pareto Principle by guessing which 20% of activities or products drive 80% of the results in this sector.",
-      "Maintain a steady, professional pace and time your delivery to hit the two-minute mark accurately."
+      "Define the customer profile by identifying their specific jobs, pains, and gains.",
+      "Map out your company value map detailing products, pain relievers, and gain creators.",
+      "Explain how matching these two sides prevents building unwanted features.",
+      "Discuss the importance of validating these assumptions with real user interviews."
     ]
   },
   "expressions": [
     {
-      "phrase": "Low-hanging fruit",
-      "meaning": "The easiest tasks, targets, or goals that can be achieved with the least amount of effort.",
-      "sentence": "Before redesigning the entire website, the product manager decided to fix the low-hanging fruit like broken links on the homepage."
+      "phrase": "Product-Market Fit",
+      "meaning": "The degree to which a product satisfies a strong market demand.",
+      "sentence": "Reaching product-market fit is the most critical milestone for any early-stage technology startup."
     },
     {
-      "phrase": "Core competency",
-      "meaning": "A defining capability or advantage that gives a business a competitive edge in the market.",
-      "sentence": "Data analytics is the main core competency that allows this retail company to outperform its rivals."
+      "phrase": "Switching Costs",
+      "meaning": "The costs a consumer incurs as a result of changing brands, suppliers, or products.",
+      "sentence": "High switching costs make it very difficult for customers to leave our software platform for a competitor."
     },
     {
-      "phrase": "Top of mind",
-      "meaning": "Being the first brand, product, or idea that comes to a consumer's mind when thinking of a specific category.",
-      "sentence": "Extensive advertising ensures that the soft drink brand remains top of mind during the summer holiday season."
+      "phrase": "Core Competency",
+      "meaning": "A defining capability that provides a business with a competitive advantage.",
+      "sentence": "Data analytics is our company's core competency and the main driver of our market success."
     }
   ],
-  "date": "2026-12-15",
+  "date": "2026-12-19",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -96,6 +96,9 @@
     "Jobs-to-be-Done (JTBD)",
     "Porter's Five Forces",
     "The Pareto Principle",
-    "The Diffusion of Innovations"
+    "The Diffusion of Innovations",
+    "The Learning Curve",
+    "The Value Proposition Canvas",
+    "Two-Sided Markets"
   ]
 }
