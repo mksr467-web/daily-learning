@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The Learning Curve",
-      "explanation": "A concept stating that as a company produces more of a product, its cumulative production experience increases, and the unit cost of production decreases at a predictable rate due to process improvements.",
-      "example": "As an airplane manufacturer builds more jets, the workers become more skilled, tools are optimized, and the time and cost required to build each subsequent jet drop significantly.",
-      "question": "How does accumulated experience directly affect the cost of production according to the learning curve?"
+      "title": "The McKinsey 7S Framework",
+      "explanation": "A management model that describes 7 factors to organize a company holistically: Structure, Strategy, Systems (hard elements), Style, Staff, Skills, and Shared Values (soft elements).",
+      "example": "When a tech company merges with a traditional bank, they must align their software systems and corporate cultures using the 7S framework.",
+      "question": "Which of the following is considered a 'hard' element in the McKinsey 7S Framework?"
     },
     {
-      "title": "The Value Proposition Canvas",
-      "explanation": "A strategic management tool designed to ensure that a product or service is positioned around what the customer actually values and needs by mapping customer tasks against company offerings.",
-      "example": "A ride-sharing app maps out that customers want to avoid parking hassles and need reliable pickup times, and then explicitly designs its feature set to relieve these specific pains.",
-      "question": "What are the two main components that the Value Proposition Canvas connects?"
+      "title": "Game Theory",
+      "explanation": "The study of mathematical models of strategic interaction among rational decision-makers. It helps businesses anticipate competitor moves in oligopolistic markets.",
+      "example": "Two rival gas stations decide whether to lower their prices. Game theory helps them figure out the most profitable pricing strategy based on the other's potential reaction.",
+      "question": "What is the primary focus of Game Theory in a business context?"
     },
     {
-      "title": "Two-Sided Markets",
-      "explanation": "Economic platforms where two distinct user groups provide each other with network benefits, requiring the platform to serve both sides to create overall value.",
-      "example": "A video game console connects game developers with players; more players attract more developers, and more games attract more players.",
-      "question": "Why must a business operating a two-sided market focus on attracting both user groups simultaneously?"
+      "title": "Discounted Cash Flow (DCF)",
+      "explanation": "A valuation method used to estimate the value of an investment based on its expected future cash flows, adjusted for the time value of money.",
+      "example": "A venture capitalist uses DCF analysis to determine how much a startup is worth today by forecasting its profits for the next five years.",
+      "question": "Why does DCF analysis adjust future cash flows for the time value of money?"
     }
   ],
   "quiz": [
     {
-      "question": "What is the primary driver of cost reduction in the learning curve concept?",
+      "question": "Which of these are classified as 'soft' elements in the McKinsey 7S Framework?",
       "options": [
-        "Inflation reduction",
-        "Cumulative production experience",
-        "Decreasing labor wages"
+        "Strategy, Structure, Systems",
+        "Shared Values, Staff, Style, Skills",
+        "Sales, Supply Chain, Software"
       ],
       "answer": 1
     },
     {
-      "question": "In the Value Proposition Canvas, what do customer pains represent?",
+      "question": "In Game Theory, what does a 'Nash Equilibrium' represent?",
       "options": [
-        "The profits made by competitors",
-        "Negative experiences or risks customers face while trying to get a job done",
-        "The total budget of the customer"
+        "A state where both players maximize joint profits by cooperating",
+        "A situation where no player has an incentive to change their chosen strategy unilaterally",
+        "A market condition where prices are permanently fixed"
       ],
       "answer": 1
     },
     {
-      "question": "Which of the following is a classic example of a two-sided market?",
+      "question": "What does a higher discount rate do to the present value of future cash flows in a DCF model?",
       "options": [
-        "A standard grocery store selling branded cereal",
-        "Credit card networks connecting merchants and cardholders",
-        "A local bakery selling bread to walk-in customers"
+        "Increases the present value",
+        "Has no effect on the present value",
+        "Decreases the present value"
       ],
-      "answer": 1
+      "answer": 2
     }
   ],
   "speaking": {
-    "task": "Spend two minutes explaining how a new software startup can use the Value Proposition Canvas to ensure product-market fit before writing any code.",
+    "task": "Imagine you are advising a traditional retail company that is losing market share. Using the concepts you learned today, explain how you would analyze their current internal alignment, evaluate a potential new investment, and anticipate your main competitor's next move.",
     "points": [
-      "Define the customer profile by identifying their specific jobs, pains, and gains.",
-      "Map out your company value map detailing products, pain relievers, and gain creators.",
-      "Explain how matching these two sides prevents building unwanted features.",
-      "Discuss the importance of validating these assumptions with real user interviews."
+      "Analyze the company's internal alignment using the hard and soft elements of the McKinsey 7S Framework.",
+      "Explain how you would apply Discounted Cash Flow (DCF) to evaluate a proposed digital transformation project.",
+      "Discuss how Game Theory helps you predict and react to the top competitor's pricing strategy.",
+      "Conclude with a clear, 2-minute strategic recommendation for the CEO."
     ]
   },
   "expressions": [
     {
-      "phrase": "Product-Market Fit",
-      "meaning": "The degree to which a product satisfies a strong market demand.",
-      "sentence": "Reaching product-market fit is the most critical milestone for any early-stage technology startup."
+      "phrase": "Time value of money",
+      "meaning": "The core principle that money available at the present time is worth more than the identical sum in the future due to its potential earning capacity.",
+      "sentence": "Because of the time value of money, receiving a payment today is always preferable to receiving the same amount next year."
     },
     {
-      "phrase": "Switching Costs",
-      "meaning": "The costs a consumer incurs as a result of changing brands, suppliers, or products.",
-      "sentence": "High switching costs make it very difficult for customers to leave our software platform for a competitor."
+      "phrase": "Zero-sum game",
+      "meaning": "A situation in which one person's gain is equivalent to another's loss, resulting in a net change of zero.",
+      "sentence": "Competing for market share in a mature industry is often a zero-sum game."
     },
     {
-      "phrase": "Core Competency",
-      "meaning": "A defining capability that provides a business with a competitive advantage.",
-      "sentence": "Data analytics is our company's core competency and the main driver of our market success."
+      "phrase": "Top-down approach",
+      "meaning": "A method of starting with the big picture or macro-level data and then breaking it down into smaller, specific details.",
+      "sentence": "We used a top-down approach to estimate our target market size before launching the new product line."
     }
   ],
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -99,6 +99,9 @@
     "The Diffusion of Innovations",
     "The Learning Curve",
     "The Value Proposition Canvas",
-    "Two-Sided Markets"
+    "Two-Sided Markets",
+    "The McKinsey 7S Framework",
+    "Game Theory",
+    "Discounted Cash Flow (DCF)"
   ]
 }
