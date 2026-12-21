@@ -1,12 +1,61 @@
 {
-  "updated": "2026-12-20T01:17:23.059213+00:00",
+  "updated": "2026-12-21T01:47:54.268146+00:00",
   "stories": [
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+      "link": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+      "date": "2026-12-21T01:37:51+00:00"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Trial and error",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
+      "date": "2026-12-21T01:36:00+00:00"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
+      "link": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+      "date": "2026-12-21T01:06:31+00:00"
+    },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-20T00:49:44+00:00"
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T22:19:15+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T17:57:08+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "The Hindu",
+      "title": "How significant is the India-Canada CEPA | Explained",
+      "link": "https://www.thehindu.com/business/Economy/how-significant-is-the-india-canada-cepa-explained/article71831615.ece",
+      "date": "2026-12-20T09:16:19+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "The Hindu",
+      "title": "What is the ‘mother of all deals’ with the European Union? | Explained",
+      "link": "https://www.thehindu.com/business/Industry/what-is-the-mother-of-all-deals-with-the-european-union-explained/article71831649.ece",
+      "date": "2026-12-20T09:14:52+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "The Hindu",
+      "title": "Car sale lingering liability: some relief",
+      "link": "https://www.thehindu.com/business/Economy/car-sale-lingering-liability-some-relief/article71837358.ece",
+      "date": "2026-12-20T02:20:36+00:00"
     },
     {
       "category": "Tech",
@@ -16,60 +65,11 @@
       "date": "2026-12-20T00:40:33+00:00"
     },
     {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
-      "link": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
-      "date": "2026-12-19T23:10:19+00:00"
-    },
-    {
-      "category": "World",
+      "category": "Tech",
       "source": "BBC News",
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-19T23:05:29+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
-      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
-      "date": "2026-12-19T22:01:45+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
-      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
-      "date": "2026-12-19T20:57:25+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Hindu",
-      "title": "Battery Smart files draft papers for ₹1,650-crore IPO",
-      "link": "https://www.thehindu.com/business/battery-smart-files-draft-papers-for-1650-crore-ipo/article71836135.ece",
-      "date": "2026-12-19T16:48:58+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Hindu",
-      "title": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
-      "link": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece",
-      "date": "2026-12-19T16:46:48+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Hindu",
-      "title": "ONGC’s overseas arm sets up energy business unit in U.S.",
-      "link": "https://www.thehindu.com/business/ongcs-overseas-arm-sets-up-energy-business-unit-in-us/article71836098.ece",
-      "date": "2026-12-19T16:37:59+00:00"
-    },
-    {
-      "category": "Tech",
-      "source": "BBC News",
-      "title": "Tech Now",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-19T01:00:00+00:00"
     }
   ]
 }
