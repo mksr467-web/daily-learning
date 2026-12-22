@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The McKinsey 7S Framework",
-      "explanation": "A management model that describes 7 factors to organize a company holistically: Structure, Strategy, Systems (hard elements), Style, Staff, Skills, and Shared Values (soft elements).",
-      "example": "When a tech company merges with a traditional bank, they must align their software systems and corporate cultures using the 7S framework.",
-      "question": "Which of the following is considered a 'hard' element in the McKinsey 7S Framework?"
+      "title": "The Eisenhower Matrix",
+      "explanation": "A time management tool that helps you prioritize tasks by urgency and importance, dividing them into four boxes: do first, schedule, delegate, or eliminate.",
+      "example": "A product manager decides to immediately fix a critical software bug (urgent and important) while planning the roadmap for next year (important, not urgent).",
+      "question": "Which category of the Eisenhower Matrix should you use for tasks that are important for long-term goals but not urgent right now?"
     },
     {
-      "title": "Game Theory",
-      "explanation": "The study of mathematical models of strategic interaction among rational decision-makers. It helps businesses anticipate competitor moves in oligopolistic markets.",
-      "example": "Two rival gas stations decide whether to lower their prices. Game theory helps them figure out the most profitable pricing strategy based on the other's potential reaction.",
-      "question": "What is the primary focus of Game Theory in a business context?"
+      "title": "The Pareto Improvement",
+      "explanation": "An economic state where at least one individual's situation is made better off without making any other individual's situation worse off.",
+      "example": "A company reorganizes its office seating chart so that two employees are closer to the natural light, while no one else is moved to a worse desk.",
+      "question": "What must be true for a change to be considered a Pareto improvement?"
     },
     {
-      "title": "Discounted Cash Flow (DCF)",
-      "explanation": "A valuation method used to estimate the value of an investment based on its expected future cash flows, adjusted for the time value of money.",
-      "example": "A venture capitalist uses DCF analysis to determine how much a startup is worth today by forecasting its profits for the next five years.",
-      "question": "Why does DCF analysis adjust future cash flows for the time value of money?"
+      "title": "Real Options Analysis",
+      "explanation": "Applying financial option pricing concepts to physical or business investments, treating strategic business decisions like options to invest further, delay, expand, or abandon a project later.",
+      "example": "A tech firm pays a small fee for exclusive rights to buy a startup in two years, waiting to see if the market grows before committing the full purchase price.",
+      "question": "How does Real Options Analysis view a business investment?"
     }
   ],
   "quiz": [
     {
-      "question": "Which of these are classified as 'soft' elements in the McKinsey 7S Framework?",
+      "question": "In the Eisenhower Matrix, what should you do with tasks that are neither urgent nor important?",
       "options": [
-        "Strategy, Structure, Systems",
-        "Shared Values, Staff, Style, Skills",
-        "Sales, Supply Chain, Software"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "In Game Theory, what does a 'Nash Equilibrium' represent?",
-      "options": [
-        "A state where both players maximize joint profits by cooperating",
-        "A situation where no player has an incentive to change their chosen strategy unilaterally",
-        "A market condition where prices are permanently fixed"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "What does a higher discount rate do to the present value of future cash flows in a DCF model?",
-      "options": [
-        "Increases the present value",
-        "Has no effect on the present value",
-        "Decreases the present value"
+        "Execute them immediately",
+        "Delegate them to someone else",
+        "Eliminate or drop them"
       ],
       "answer": 2
+    },
+    {
+      "question": "What defines a Pareto improvement in economics?",
+      "options": [
+        "Total wealth increases by at least ten percent",
+        "At least one person is better off without anyone becoming worse off",
+        "All participants achieve equal economic output"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the primary benefit of using Real Options Analysis in strategic management?",
+      "options": [
+        "It guarantees positive returns on all projects",
+        "It accounts for the value of flexibility and waiting in uncertain conditions",
+        "It eliminates all financial risks associated with debt financing"
+      ],
+      "answer": 1
     }
   ],
   "speaking": {
-    "task": "Imagine you are advising a traditional retail company that is losing market share. Using the concepts you learned today, explain how you would analyze their current internal alignment, evaluate a potential new investment, and anticipate your main competitor's next move.",
+    "task": "You are pitching a new software tool to your company's executive committee. Using the concept of the Eisenhower Matrix, explain how this tool will help the management team shift their daily focus from reactive fire-fighting to strategic long-term planning. Speak for about two minutes.",
     "points": [
-      "Analyze the company's internal alignment using the hard and soft elements of the McKinsey 7S Framework.",
-      "Explain how you would apply Discounted Cash Flow (DCF) to evaluate a proposed digital transformation project.",
-      "Discuss how Game Theory helps you predict and react to the top competitor's pricing strategy.",
-      "Conclude with a clear, 2-minute strategic recommendation for the CEO."
+      "Clearly define the problem of managers being trapped in urgent but unimportant tasks.",
+      "Introduce the Eisenhower Matrix and how the software automates delegation and elimination.",
+      "Explain how freeing up time impacts long-term strategic growth.",
+      "Conclude with a strong, persuasive call to action for adopting the software."
     ]
   },
   "expressions": [
     {
-      "phrase": "Time value of money",
-      "meaning": "The core principle that money available at the present time is worth more than the identical sum in the future due to its potential earning capacity.",
-      "sentence": "Because of the time value of money, receiving a payment today is always preferable to receiving the same amount next year."
+      "phrase": "Low-hanging fruit",
+      "meaning": "Easily achievable tasks, targets, or quick wins that require minimal effort.",
+      "sentence": "Instead of tackling the complex market expansion first, the team decided to go after the low-hanging fruit by upselling existing customers."
     },
     {
-      "phrase": "Zero-sum game",
-      "meaning": "A situation in which one person's gain is equivalent to another's loss, resulting in a net change of zero.",
-      "sentence": "Competing for market share in a mature industry is often a zero-sum game."
+      "phrase": "Bottleneck",
+      "meaning": "A point of congestion in a production process or system that slows down overall output.",
+      "sentence": "The approval process for new marketing campaigns became a major bottleneck, delaying our product launch by two weeks."
     },
     {
-      "phrase": "Top-down approach",
-      "meaning": "A method of starting with the big picture or macro-level data and then breaking it down into smaller, specific details.",
-      "sentence": "We used a top-down approach to estimate our target market size before launching the new product line."
+      "phrase": "Core competency",
+      "meaning": "A defining capability or advantage that gives a business a competitive edge.",
+      "sentence": "Data analytics is our firm's core competency, allowing us to predict consumer trends better than our rivals."
     }
   ],
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -102,6 +102,9 @@
     "Two-Sided Markets",
     "The McKinsey 7S Framework",
     "Game Theory",
-    "Discounted Cash Flow (DCF)"
+    "Discounted Cash Flow (DCF)",
+    "The Eisenhower Matrix",
+    "The Pareto Improvement",
+    "Real Options Analysis"
   ]
 }
