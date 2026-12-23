@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The Eisenhower Matrix",
-      "explanation": "A time management tool that helps you prioritize tasks by urgency and importance, dividing them into four boxes: do first, schedule, delegate, or eliminate.",
-      "example": "A product manager decides to immediately fix a critical software bug (urgent and important) while planning the roadmap for next year (important, not urgent).",
-      "question": "Which category of the Eisenhower Matrix should you use for tasks that are important for long-term goals but not urgent right now?"
+      "title": "The Resource-Based View (RBV)",
+      "explanation": "A strategic management framework that suggests a company achieves competitive advantage by utilizing bundles of valuable, rare, inimitable, and non-substitutable resources and capabilities.",
+      "example": "A tech company owns a proprietary artificial intelligence algorithm that no competitor can easily copy or buy on the open market.",
+      "question": "Which of the following describes a resource that is difficult for competitors to copy?"
     },
     {
-      "title": "The Pareto Improvement",
-      "explanation": "An economic state where at least one individual's situation is made better off without making any other individual's situation worse off.",
-      "example": "A company reorganizes its office seating chart so that two employees are closer to the natural light, while no one else is moved to a worse desk.",
-      "question": "What must be true for a change to be considered a Pareto improvement?"
+      "title": "Net Present Value (NPV)",
+      "explanation": "A financial metric that calculates the total value of all future cash flows, discounted back to the present day, minus the initial investment cost.",
+      "example": "An investment of $10,000 today generates cash flows whose total present value is $15,000, resulting in an NPV of $5,000.",
+      "question": "What does a positive Net Present Value indicate about an investment project?"
     },
     {
-      "title": "Real Options Analysis",
-      "explanation": "Applying financial option pricing concepts to physical or business investments, treating strategic business decisions like options to invest further, delay, expand, or abandon a project later.",
-      "example": "A tech firm pays a small fee for exclusive rights to buy a startup in two years, waiting to see if the market grows before committing the full purchase price.",
-      "question": "How does Real Options Analysis view a business investment?"
+      "title": "The Kano Model",
+      "explanation": "A product management framework used to categorize customer preferences into different types of quality based on how they affect customer satisfaction.",
+      "example": "A smartphone having a battery life that lasts two days delights the customer, while a phone screen that turns on is merely expected.",
+      "question": "In the Kano Model, what are product features that simply satisfy customers when present and dissatisfy when absent called?"
     }
   ],
   "quiz": [
     {
-      "question": "In the Eisenhower Matrix, what should you do with tasks that are neither urgent nor important?",
+      "question": "In the Resource-Based View (RBV), what do the letters VRIO stand for?",
       "options": [
-        "Execute them immediately",
-        "Delegate them to someone else",
-        "Eliminate or drop them"
+        "Value, Rarity, Inimitability, Organization",
+        "Volume, Revenue, Innovation, Operations",
+        "Velocity, Risk, Investment, Output"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "If a project has an NPV of zero, what does it mean?",
+      "options": [
+        "The project loses money",
+        "The project earns exactly the minimum required rate of return",
+        "The project yields infinite profits"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which category in the Kano Model refers to features that customers do not explicitly ask for, but which create high satisfaction when included?",
+      "options": [
+        "Must-be quality",
+        "One-dimensional quality",
+        "Delighter quality"
       ],
       "answer": 2
-    },
-    {
-      "question": "What defines a Pareto improvement in economics?",
-      "options": [
-        "Total wealth increases by at least ten percent",
-        "At least one person is better off without anyone becoming worse off",
-        "All participants achieve equal economic output"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "What is the primary benefit of using Real Options Analysis in strategic management?",
-      "options": [
-        "It guarantees positive returns on all projects",
-        "It accounts for the value of flexibility and waiting in uncertain conditions",
-        "It eliminates all financial risks associated with debt financing"
-      ],
-      "answer": 1
     }
   ],
   "speaking": {
-    "task": "You are pitching a new software tool to your company's executive committee. Using the concept of the Eisenhower Matrix, explain how this tool will help the management team shift their daily focus from reactive fire-fighting to strategic long-term planning. Speak for about two minutes.",
+    "task": "Explain how you would use the Resource-Based View and the Kano Model together to evaluate a new software product feature.",
     "points": [
-      "Clearly define the problem of managers being trapped in urgent but unimportant tasks.",
-      "Introduce the Eisenhower Matrix and how the software automates delegation and elimination.",
-      "Explain how freeing up time impacts long-term strategic growth.",
-      "Conclude with a strong, persuasive call to action for adopting the software."
+      "Identify internal company resources required for the feature",
+      "Assess whether these resources are rare and hard to copy",
+      "Apply the Kano Model to determine if the feature is a basic need or a delighter",
+      "Conclude how this combination helps decide product strategy"
     ]
   },
   "expressions": [
     {
-      "phrase": "Low-hanging fruit",
-      "meaning": "Easily achievable tasks, targets, or quick wins that require minimal effort.",
-      "sentence": "Instead of tackling the complex market expansion first, the team decided to go after the low-hanging fruit by upselling existing customers."
+      "phrase": "Burn rate",
+      "meaning": "The rate at which a company spends its existing venture capital or cash reserves before generating positive cash flow.",
+      "sentence": "The startup needs to reduce its monthly burn rate to survive the next twelve months."
     },
     {
-      "phrase": "Bottleneck",
-      "meaning": "A point of congestion in a production process or system that slows down overall output.",
-      "sentence": "The approval process for new marketing campaigns became a major bottleneck, delaying our product launch by two weeks."
+      "phrase": "Top-line growth",
+      "meaning": "An increase in gross sales or total revenue before any costs or expenses are deducted.",
+      "sentence": "The marketing campaign successfully drove strong top-line growth for the apparel brand."
     },
     {
-      "phrase": "Core competency",
-      "meaning": "A defining capability or advantage that gives a business a competitive edge.",
-      "sentence": "Data analytics is our firm's core competency, allowing us to predict consumer trends better than our rivals."
+      "phrase": "Moat",
+      "meaning": "A sustainable competitive advantage that protects a business from competitors and protects its market share.",
+      "sentence": "Strong brand loyalty and proprietary technology form a wide economic moat for the company."
     }
   ],
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -105,6 +105,9 @@
     "Discounted Cash Flow (DCF)",
     "The Eisenhower Matrix",
     "The Pareto Improvement",
-    "Real Options Analysis"
+    "Real Options Analysis",
+    "The Resource-Based View (RBV)",
+    "Net Present Value (NPV)",
+    "The Kano Model"
   ]
 }
