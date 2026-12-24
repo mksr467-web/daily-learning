@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The Resource-Based View (RBV)",
-      "explanation": "A strategic management framework that suggests a company achieves competitive advantage by utilizing bundles of valuable, rare, inimitable, and non-substitutable resources and capabilities.",
-      "example": "A tech company owns a proprietary artificial intelligence algorithm that no competitor can easily copy or buy on the open market.",
-      "question": "Which of the following describes a resource that is difficult for competitors to copy?"
+      "title": "The McKinsey 7S Framework",
+      "explanation": "A management model that describes 7 factors to organize a company holistically: Strategy, Structure, Systems (hard elements), Shared Values, Style, Staff, and Skills (soft elements).",
+      "example": "When merging two companies, leaders use the 7S framework to ensure that not only the strategies and structures align, but also the staff skills and shared corporate values.",
+      "question": "Which of the following are considered 'hard' elements in the McKinsey 7S Framework?"
     },
     {
       "title": "Net Present Value (NPV)",
-      "explanation": "A financial metric that calculates the total value of all future cash flows, discounted back to the present day, minus the initial investment cost.",
-      "example": "An investment of $10,000 today generates cash flows whose total present value is $15,000, resulting in an NPV of $5,000.",
-      "question": "What does a positive Net Present Value indicate about an investment project?"
+      "explanation": "A financial metric that calculates the difference between the present value of cash inflows and the present value of cash outflows over a period of time, used in capital budgeting to analyze profitability.",
+      "example": "A company considers a new factory with an NPV of $2 million, meaning the project is expected to add value and should be accepted.",
+      "question": "What does a positive Net Present Value (NPV) indicate about an investment project?"
     },
     {
       "title": "The Kano Model",
-      "explanation": "A product management framework used to categorize customer preferences into different types of quality based on how they affect customer satisfaction.",
-      "example": "A smartphone having a battery life that lasts two days delights the customer, while a phone screen that turns on is merely expected.",
-      "question": "In the Kano Model, what are product features that simply satisfy customers when present and dissatisfy when absent called?"
+      "explanation": "A product development and customer satisfaction theory that classifies customer preferences into categories: must-be quality, one-dimensional quality, and attractive quality.",
+      "example": "A smartphone having a battery that lasts a full day is a 'must-be' feature, while a free cloud storage upgrade is an 'attractive' feature that delights users.",
+      "question": "In the Kano Model, how are features that delight customers unexpectedly classified?"
     }
   ],
   "quiz": [
     {
-      "question": "In the Resource-Based View (RBV), what do the letters VRIO stand for?",
+      "question": "Which elements belong to the 'soft' side of the McKinsey 7S Framework?",
       "options": [
-        "Value, Rarity, Inimitability, Organization",
-        "Volume, Revenue, Innovation, Operations",
-        "Velocity, Risk, Investment, Output"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "If a project has an NPV of zero, what does it mean?",
-      "options": [
-        "The project loses money",
-        "The project earns exactly the minimum required rate of return",
-        "The project yields infinite profits"
+        "Strategy, Structure, Systems",
+        "Shared Values, Style, Staff, Skills",
+        "Sales, Supply Chain, Software"
       ],
       "answer": 1
     },
     {
-      "question": "Which category in the Kano Model refers to features that customers do not explicitly ask for, but which create high satisfaction when included?",
+      "question": "If a proposed business project has a negative NPV, what typically happens?",
       "options": [
-        "Must-be quality",
-        "One-dimensional quality",
-        "Delighter quality"
+        "It is rejected because it is expected to destroy value",
+        "It is accepted immediately to boost short-term revenue",
+        "It means the company has zero cash flow"
       ],
-      "answer": 2
+      "answer": 0
+    },
+    {
+      "question": "In the Kano Model, 'Must-be' qualities are best described as:",
+      "options": [
+        "Features that completely surprise and delight the user",
+        "Basic expectations that cause extreme dissatisfaction if missing",
+        "Optional add-ons that customers rarely use"
+      ],
+      "answer": 1
     }
   ],
   "speaking": {
-    "task": "Explain how you would use the Resource-Based View and the Kano Model together to evaluate a new software product feature.",
+    "task": "Imagine you are presenting a new product launch proposal to your executive board. Explain how you evaluated the financial viability using Net Present Value, how you categorized user features using the Kano Model, and how you ensured internal alignment using the McKinsey 7S Framework.",
     "points": [
-      "Identify internal company resources required for the feature",
-      "Assess whether these resources are rare and hard to copy",
-      "Apply the Kano Model to determine if the feature is a basic need or a delighter",
-      "Conclude how this combination helps decide product strategy"
+      "State the projected NPV and explain why the investment creates value.",
+      "Describe how 'must-be' and 'attractive' features from the Kano Model were prioritized.",
+      "Explain how the hard and soft elements of the McKinsey 7S Framework support the new product launch.",
+      "Conclude with a clear recommendation for the board to approve the project."
     ]
   },
   "expressions": [
     {
-      "phrase": "Burn rate",
-      "meaning": "The rate at which a company spends its existing venture capital or cash reserves before generating positive cash flow.",
-      "sentence": "The startup needs to reduce its monthly burn rate to survive the next twelve months."
+      "phrase": "bottom-line impact",
+      "meaning": "The effect that an action, decision, or product has on a company's net income or profitability.",
+      "sentence": "Implementing the new automated inventory system had a massive positive impact on our bottom-line."
     },
     {
-      "phrase": "Top-line growth",
-      "meaning": "An increase in gross sales or total revenue before any costs or expenses are deducted.",
-      "sentence": "The marketing campaign successfully drove strong top-line growth for the apparel brand."
+      "phrase": "holistic approach",
+      "meaning": "A way of doing something that considers all parts of a system rather than just isolated components.",
+      "sentence": "A successful organizational change requires a holistic approach that includes both structural updates and cultural shifts."
     },
     {
-      "phrase": "Moat",
-      "meaning": "A sustainable competitive advantage that protects a business from competitors and protects its market share.",
-      "sentence": "Strong brand loyalty and proprietary technology form a wide economic moat for the company."
+      "phrase": "capital budgeting",
+      "meaning": "The process a business uses to evaluate potential major projects or investments.",
+      "sentence": "Rigorous capital budgeting ensures that our limited financial resources are allocated to the most profitable initiatives."
     }
   ],
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -107,6 +107,9 @@
     "The Pareto Improvement",
     "Real Options Analysis",
     "The Resource-Based View (RBV)",
+    "Net Present Value (NPV)",
+    "The Kano Model",
+    "The McKinsey 7S Framework",
     "Net Present Value (NPV)",
     "The Kano Model"
   ]
