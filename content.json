@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The McKinsey 7S Framework",
-      "explanation": "A management model that describes 7 factors to organize a company holistically: Strategy, Structure, Systems (hard elements), Shared Values, Style, Staff, and Skills (soft elements).",
-      "example": "When merging two companies, leaders use the 7S framework to ensure that not only the strategies and structures align, but also the staff skills and shared corporate values.",
-      "question": "Which of the following are considered 'hard' elements in the McKinsey 7S Framework?"
+      "title": "The Product Life Cycle",
+      "explanation": "A business model that describes the stages a product goes through from its first introduction to the market until it is eventually retired. The stages are Introduction, Growth, Maturity, and Decline. Each stage requires different strategies for pricing, marketing, and cost control.",
+      "example": "A smartphone starts with high research costs and low sales in introduction, grows rapidly in sales, reaches peak market saturation in maturity, and finally sees falling sales in decline as newer technology replaces it.",
+      "question": "During which stage of the Product Life Cycle do sales typically peak and competition become the most intense?"
     },
     {
-      "title": "Net Present Value (NPV)",
-      "explanation": "A financial metric that calculates the difference between the present value of cash inflows and the present value of cash outflows over a period of time, used in capital budgeting to analyze profitability.",
-      "example": "A company considers a new factory with an NPV of $2 million, meaning the project is expected to add value and should be accepted.",
-      "question": "What does a positive Net Present Value (NPV) indicate about an investment project?"
+      "title": "Comparative Advantage",
+      "explanation": "An economic principle stating that a country or business can produce a particular good or service at a lower opportunity cost than its competitors. It forms the foundation for international trade and specialization.",
+      "example": "If Country A can produce wine more efficiently than cloth relative to Country B, it has a comparative advantage in wine production and should focus on that.",
+      "question": "What core economic concept is the primary driver behind the theory of Comparative Advantage?"
     },
     {
-      "title": "The Kano Model",
-      "explanation": "A product development and customer satisfaction theory that classifies customer preferences into categories: must-be quality, one-dimensional quality, and attractive quality.",
-      "example": "A smartphone having a battery that lasts a full day is a 'must-be' feature, while a free cloud storage upgrade is an 'attractive' feature that delights users.",
-      "question": "In the Kano Model, how are features that delight customers unexpectedly classified?"
+      "title": "Monopoly",
+      "explanation": "A market structure where a single company or entity is the sole supplier of a particular good or service in a market, giving it significant pricing power and freedom from direct competition.",
+      "example": "A utility company that is the only authorized provider of electricity to a specific city operates as a monopoly.",
+      "question": "Which characteristic is most definitive of a pure monopoly?"
     }
   ],
   "quiz": [
     {
-      "question": "Which elements belong to the 'soft' side of the McKinsey 7S Framework?",
+      "question": "Which stage of the Product Life Cycle typically features the highest promotional spending to build initial awareness?",
       "options": [
-        "Strategy, Structure, Systems",
-        "Shared Values, Style, Staff, Skills",
-        "Sales, Supply Chain, Software"
+        "Decline",
+        "Introduction",
+        "Maturity"
       ],
       "answer": 1
     },
     {
-      "question": "If a proposed business project has a negative NPV, what typically happens?",
+      "question": "What does Comparative Advantage focus on instead of absolute efficiency?",
       "options": [
-        "It is rejected because it is expected to destroy value",
-        "It is accepted immediately to boost short-term revenue",
-        "It means the company has zero cash flow"
+        "Opportunity cost",
+        "Total revenue",
+        "Production volume"
       ],
       "answer": 0
     },
     {
-      "question": "In the Kano Model, 'Must-be' qualities are best described as:",
+      "question": "Why do monopolies usually face strict government regulation?",
       "options": [
-        "Features that completely surprise and delight the user",
-        "Basic expectations that cause extreme dissatisfaction if missing",
-        "Optional add-ons that customers rarely use"
+        "To prevent them from hiring too many employees",
+        "To prevent abuse of pricing power and protect consumers",
+        "To encourage them to spend more on advertising"
       ],
       "answer": 1
     }
   ],
   "speaking": {
-    "task": "Imagine you are presenting a new product launch proposal to your executive board. Explain how you evaluated the financial viability using Net Present Value, how you categorized user features using the Kano Model, and how you ensured internal alignment using the McKinsey 7S Framework.",
+    "task": "Choose a mature product you use every day. Describe how the company can extend its life cycle using new marketing or product updates instead of letting it enter the decline phase. Speak for about 2 minutes.",
     "points": [
-      "State the projected NPV and explain why the investment creates value.",
-      "Describe how 'must-be' and 'attractive' features from the Kano Model were prioritized.",
-      "Explain how the hard and soft elements of the McKinsey 7S Framework support the new product launch.",
-      "Conclude with a clear recommendation for the board to approve the project."
+      "Identify the product and its current position in the market.",
+      "Explain two specific strategies to revive or sustain growth.",
+      "Discuss potential risks of trying to extend the life cycle.",
+      "Conclude with the expected outcome of your strategy."
     ]
   },
   "expressions": [
     {
-      "phrase": "bottom-line impact",
-      "meaning": "The effect that an action, decision, or product has on a company's net income or profitability.",
-      "sentence": "Implementing the new automated inventory system had a massive positive impact on our bottom-line."
+      "phrase": "Barrier to entry",
+      "meaning": "An obstacle that makes it difficult for a new company to enter a specific market or industry.",
+      "sentence": "High capital requirements and strict government regulations create a strong barrier to entry in the airline industry."
     },
     {
-      "phrase": "holistic approach",
-      "meaning": "A way of doing something that considers all parts of a system rather than just isolated components.",
-      "sentence": "A successful organizational change requires a holistic approach that includes both structural updates and cultural shifts."
+      "phrase": "Top-of-mind awareness",
+      "meaning": "The tendency of a brand to be the first one that comes to a customer's mind when thinking of a particular industry.",
+      "sentence": "Effective marketing campaigns help the company maintain top-of-mind awareness among young consumers."
     },
     {
-      "phrase": "capital budgeting",
-      "meaning": "The process a business uses to evaluate potential major projects or investments.",
-      "sentence": "Rigorous capital budgeting ensures that our limited financial resources are allocated to the most profitable initiatives."
+      "phrase": "Economies of scope",
+      "meaning": "A proportional saving in costs gained by producing two or more distinct goods, when the cost of doing so is less than producing each separately.",
+      "sentence": "The software company achieved economies of scope by using its existing customer support team to launch a new cloud service."
     }
   ],
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -111,6 +111,9 @@
     "The Kano Model",
     "The McKinsey 7S Framework",
     "Net Present Value (NPV)",
-    "The Kano Model"
+    "The Kano Model",
+    "The Product Life Cycle",
+    "Comparative Advantage",
+    "Monopoly"
   ]
 }
