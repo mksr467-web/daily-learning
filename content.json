@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The Product Life Cycle",
-      "explanation": "A business model that describes the stages a product goes through from its first introduction to the market until it is eventually retired. The stages are Introduction, Growth, Maturity, and Decline. Each stage requires different strategies for pricing, marketing, and cost control.",
-      "example": "A smartphone starts with high research costs and low sales in introduction, grows rapidly in sales, reaches peak market saturation in maturity, and finally sees falling sales in decline as newer technology replaces it.",
-      "question": "During which stage of the Product Life Cycle do sales typically peak and competition become the most intense?"
+      "title": "The Innovator's Dilemma",
+      "explanation": "A business theory stating that successful companies often fail because they focus too much on satisfying their current profitable customers' needs, while ignoring simpler, cheaper innovations that eventually capture the mass market.",
+      "example": "A traditional taxi company ignores ridesharing apps because their current customers prefer black cars, until the ridesharing app takes over the entire transportation market.",
+      "question": "What is the primary reason established companies fall into the Innovator's Dilemma?"
     },
     {
-      "title": "Comparative Advantage",
-      "explanation": "An economic principle stating that a country or business can produce a particular good or service at a lower opportunity cost than its competitors. It forms the foundation for international trade and specialization.",
-      "example": "If Country A can produce wine more efficiently than cloth relative to Country B, it has a comparative advantage in wine production and should focus on that.",
-      "question": "What core economic concept is the primary driver behind the theory of Comparative Advantage?"
+      "title": "Asymmetric Information",
+      "explanation": "An economic situation where one party in a transaction has more or better information than the other, often leading to market failures like adverse selection or moral hazard.",
+      "example": "A seller of a used car knows if the car is faulty, but the buyer does not, creating an unequal playing field during the sale.",
+      "question": "What does Asymmetric Information create in a transaction?"
     },
     {
-      "title": "Monopoly",
-      "explanation": "A market structure where a single company or entity is the sole supplier of a particular good or service in a market, giving it significant pricing power and freedom from direct competition.",
-      "example": "A utility company that is the only authorized provider of electricity to a specific city operates as a monopoly.",
-      "question": "Which characteristic is most definitive of a pure monopoly?"
+      "title": "Working Capital",
+      "explanation": "A financial metric that measures a company's short-term financial health, calculated as current assets minus current liabilities. It shows if a business has enough cash to cover its day-to-day operations.",
+      "example": "A retail store needs enough cash in the bank and inventory on shelves to pay suppliers and staff today, even if customers pay them next month.",
+      "question": "How is Working Capital calculated?"
     }
   ],
   "quiz": [
     {
-      "question": "Which stage of the Product Life Cycle typically features the highest promotional spending to build initial awareness?",
+      "question": "Why do established companies often ignore disruptive trends according to the Innovator's Dilemma?",
       "options": [
-        "Decline",
-        "Introduction",
-        "Maturity"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "What does Comparative Advantage focus on instead of absolute efficiency?",
-      "options": [
-        "Opportunity cost",
-        "Total revenue",
-        "Production volume"
+        "They are focused on serving their current profitable customers' demands.",
+        "They lack the financial capital to invest in new technology.",
+        "Government regulations prevent them from changing."
       ],
       "answer": 0
     },
     {
-      "question": "Why do monopolies usually face strict government regulation?",
+      "question": "Which of the following best describes Asymmetric Information?",
       "options": [
-        "To prevent them from hiring too many employees",
-        "To prevent abuse of pricing power and protect consumers",
-        "To encourage them to spend more on advertising"
+        "Both buyers and sellers have equal access to market data.",
+        "One party in a transaction possesses more knowledge than the other.",
+        "Prices are too high for average consumers to afford."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What does a healthy Working Capital indicate about a company?",
+      "options": [
+        "It has high long-term debt obligations.",
+        "It has enough short-term assets to cover short-term debts and daily operations.",
+        "It is guaranteed to launch successful new products."
       ],
       "answer": 1
     }
   ],
   "speaking": {
-    "task": "Choose a mature product you use every day. Describe how the company can extend its life cycle using new marketing or product updates instead of letting it enter the decline phase. Speak for about 2 minutes.",
+    "task": "Imagine you are consulting a traditional brick-and-mortar retail store that is losing market share to online competitors. Using the concepts of the Innovator's Dilemma and Working Capital, explain to the CEO why they must pay attention to low-cost digital alternatives and why managing short-term cash flow is critical during this transition. Speak for about 2 minutes.",
     "points": [
-      "Identify the product and its current position in the market.",
-      "Explain two specific strategies to revive or sustain growth.",
-      "Discuss potential risks of trying to extend the life cycle.",
-      "Conclude with the expected outcome of your strategy."
+      "Acknowledge the current success of their traditional retail model.",
+      "Explain how the Innovator's Dilemma causes them to miss threats from cheaper, simpler online alternatives.",
+      "Discuss why maintaining healthy Working Capital is essential to fund new digital experiments.",
+      "Conclude with a clear recommendation on how to balance current operations with future innovations."
     ]
   },
   "expressions": [
     {
-      "phrase": "Barrier to entry",
-      "meaning": "An obstacle that makes it difficult for a new company to enter a specific market or industry.",
-      "sentence": "High capital requirements and strict government regulations create a strong barrier to entry in the airline industry."
+      "phrase": "Burning rate",
+      "meaning": "The speed at which a company spends its available money before it starts generating a profit.",
+      "sentence": "The startup needs to lower its burning rate if it wants to survive the next twelve months without raising more money."
     },
     {
-      "phrase": "Top-of-mind awareness",
-      "meaning": "The tendency of a brand to be the first one that comes to a customer's mind when thinking of a particular industry.",
-      "sentence": "Effective marketing campaigns help the company maintain top-of-mind awareness among young consumers."
+      "phrase": "Bottom line",
+      "meaning": "A company's total earnings or net profit after all expenses have been paid.",
+      "sentence": "Opening the new warehouse increased our operational costs, but it ultimately improved our bottom line."
     },
     {
-      "phrase": "Economies of scope",
-      "meaning": "A proportional saving in costs gained by producing two or more distinct goods, when the cost of doing so is less than producing each separately.",
-      "sentence": "The software company achieved economies of scope by using its existing customer support team to launch a new cloud service."
+      "phrase": "Low-hanging fruit",
+      "meaning": "Easy tasks or goals that can be achieved quickly and with very little effort.",
+      "sentence": "Before we redesign the entire website, let's fix the broken checkout buttons as they are the low-hanging fruit."
     }
   ],
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -114,6 +114,9 @@
     "The Kano Model",
     "The Product Life Cycle",
     "Comparative Advantage",
-    "Monopoly"
+    "Monopoly",
+    "The Innovator's Dilemma",
+    "Asymmetric Information",
+    "Working Capital"
   ]
 }
