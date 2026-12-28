@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The Innovator's Dilemma",
-      "explanation": "A business theory stating that successful companies often fail because they focus too much on satisfying their current profitable customers' needs, while ignoring simpler, cheaper innovations that eventually capture the mass market.",
-      "example": "A traditional taxi company ignores ridesharing apps because their current customers prefer black cars, until the ridesharing app takes over the entire transportation market.",
-      "question": "What is the primary reason established companies fall into the Innovator's Dilemma?"
+      "title": "The McKinsey 7S Framework",
+      "explanation": "A management model that describes how seven elements of a company must be aligned for it to be successful. These are split into 'Hard Elements' (Strategy, Structure, Systems) and 'Soft Elements' (Shared Values, Style, Staff, Skills).",
+      "example": "A retail company changing its strategy must also update its staff skills and internal systems to ensure the new strategy actually works.",
+      "question": "Which elements of the McKinsey 7S framework are considered 'Hard Elements'?"
     },
     {
-      "title": "Asymmetric Information",
-      "explanation": "An economic situation where one party in a transaction has more or better information than the other, often leading to market failures like adverse selection or moral hazard.",
-      "example": "A seller of a used car knows if the car is faulty, but the buyer does not, creating an unequal playing field during the sale.",
-      "question": "What does Asymmetric Information create in a transaction?"
+      "title": "Economic Order Quantity (EOQ)",
+      "explanation": "A formula used in operations management to determine the optimal order quantity that a company should purchase to minimize the total costs of ordering and holding inventory.",
+      "example": "A laptop manufacturer calculates EOQ to decide how many computer processors to order at one time to avoid both running out of stock and paying too much for warehouse storage.",
+      "question": "What two main costs does Economic Order Quantity (EOQ) aim to balance and minimize?"
     },
     {
-      "title": "Working Capital",
-      "explanation": "A financial metric that measures a company's short-term financial health, calculated as current assets minus current liabilities. It shows if a business has enough cash to cover its day-to-day operations.",
-      "example": "A retail store needs enough cash in the bank and inventory on shelves to pay suppliers and staff today, even if customers pay them next month.",
-      "question": "How is Working Capital calculated?"
+      "title": "Transaction Cost Economics",
+      "explanation": "A theory suggesting that companies choose how to organize economic activity—such as whether to make a product in-house or buy it from an outside supplier—based on the costs involved in making the transaction, including search, negotiation, and enforcement costs.",
+      "example": "A car maker might decide to buy tires from an external supplier because the market price is lower than the administrative cost of setting up their own tire factory.",
+      "question": "What is a primary decision that Transaction Cost Economics helps a company make?"
     }
   ],
   "quiz": [
     {
-      "question": "Why do established companies often ignore disruptive trends according to the Innovator's Dilemma?",
+      "question": "In the McKinsey 7S Framework, which of the following is classified as a 'Soft Element'?",
       "options": [
-        "They are focused on serving their current profitable customers' demands.",
-        "They lack the financial capital to invest in new technology.",
-        "Government regulations prevent them from changing."
+        "Strategy",
+        "Shared Values",
+        "Structure"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the primary goal of calculating the Economic Order Quantity (EOQ)?",
+      "options": [
+        "To maximize sales revenue",
+        "To minimize total ordering and holding costs",
+        "To negotiate lower salaries for warehouse staff"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Transaction Cost Economics helps a firm decide whether to...",
+      "options": [
+        "make a product in-house or buy it from an outside supplier",
+        "raise prices during high market demand",
+        "issue new shares of stock or take a bank loan"
       ],
       "answer": 0
-    },
-    {
-      "question": "Which of the following best describes Asymmetric Information?",
-      "options": [
-        "Both buyers and sellers have equal access to market data.",
-        "One party in a transaction possesses more knowledge than the other.",
-        "Prices are too high for average consumers to afford."
-      ],
-      "answer": 1
-    },
-    {
-      "question": "What does a healthy Working Capital indicate about a company?",
-      "options": [
-        "It has high long-term debt obligations.",
-        "It has enough short-term assets to cover short-term debts and daily operations.",
-        "It is guaranteed to launch successful new products."
-      ],
-      "answer": 1
     }
   ],
   "speaking": {
-    "task": "Imagine you are consulting a traditional brick-and-mortar retail store that is losing market share to online competitors. Using the concepts of the Innovator's Dilemma and Working Capital, explain to the CEO why they must pay attention to low-cost digital alternatives and why managing short-term cash flow is critical during this transition. Speak for about 2 minutes.",
+    "task": "Choose a product your company makes or uses. Explain whether you should produce it in-house or buy it from an external supplier, using the ideas of transaction costs and alignment.",
     "points": [
-      "Acknowledge the current success of their traditional retail model.",
-      "Explain how the Innovator's Dilemma causes them to miss threats from cheaper, simpler online alternatives.",
-      "Discuss why maintaining healthy Working Capital is essential to fund new digital experiments.",
-      "Conclude with a clear recommendation on how to balance current operations with future innovations."
+      "Identify the product and the current way it is sourced.",
+      "Describe the internal and external transaction costs involved.",
+      "Analyze how company structure and systems affect this decision.",
+      "Conclude with a final recommendation on whether to make or buy."
     ]
   },
   "expressions": [
     {
-      "phrase": "Burning rate",
-      "meaning": "The speed at which a company spends its available money before it starts generating a profit.",
-      "sentence": "The startup needs to lower its burning rate if it wants to survive the next twelve months without raising more money."
+      "phrase": "Make or Buy",
+      "meaning": "The strategic decision between producing a good internally or purchasing it from an external supplier.",
+      "sentence": "The executive team held a meeting to discuss the make or buy decision for their new software component."
     },
     {
-      "phrase": "Bottom line",
-      "meaning": "A company's total earnings or net profit after all expenses have been paid.",
-      "sentence": "Opening the new warehouse increased our operational costs, but it ultimately improved our bottom line."
+      "phrase": "Inventory Holding Cost",
+      "meaning": "The total cost associated with storing and keeping inventory over a specific period of time.",
+      "sentence": "By reducing our excess stock, we significantly lowered our annual inventory holding costs."
     },
     {
-      "phrase": "Low-hanging fruit",
-      "meaning": "Easy tasks or goals that can be achieved quickly and with very little effort.",
-      "sentence": "Before we redesign the entire website, let's fix the broken checkout buttons as they are the low-hanging fruit."
+      "phrase": "Organizational Alignment",
+      "meaning": "The degree to which all parts of a company work together to support its strategy and goals.",
+      "sentence": "Successful execution of the new business plan depends entirely on strong organizational alignment."
     }
   ],
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -117,6 +117,9 @@
     "Monopoly",
     "The Innovator's Dilemma",
     "Asymmetric Information",
-    "Working Capital"
+    "Working Capital",
+    "The McKinsey 7S Framework",
+    "Economic Order Quantity (EOQ)",
+    "Transaction Cost Economics"
   ]
 }
