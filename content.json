@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The McKinsey 7S Framework",
-      "explanation": "A management model that describes how seven elements of a company must be aligned for it to be successful. These are split into 'Hard Elements' (Strategy, Structure, Systems) and 'Soft Elements' (Shared Values, Style, Staff, Skills).",
-      "example": "A retail company changing its strategy must also update its staff skills and internal systems to ensure the new strategy actually works.",
-      "question": "Which elements of the McKinsey 7S framework are considered 'Hard Elements'?"
+      "title": "The Flywheel Effect",
+      "explanation": "A business concept where small successes build upon each other over time, gaining momentum until growth becomes self-sustaining and hard to stop.",
+      "example": "Amazon offers low prices, which attracts more customers, which attracts more third-party sellers, which lowers costs and allows for even lower prices.",
+      "question": "How does the Flywheel Effect impact long-term company growth?"
     },
     {
-      "title": "Economic Order Quantity (EOQ)",
-      "explanation": "A formula used in operations management to determine the optimal order quantity that a company should purchase to minimize the total costs of ordering and holding inventory.",
-      "example": "A laptop manufacturer calculates EOQ to decide how many computer processors to order at one time to avoid both running out of stock and paying too much for warehouse storage.",
-      "question": "What two main costs does Economic Order Quantity (EOQ) aim to balance and minimize?"
+      "title": "Bargaining Power of Buyers",
+      "explanation": "A force from Porter's framework where powerful customers can drive down prices or demand higher quality, reducing industry profitability.",
+      "example": "A massive supermarket chain can demand lower wholesale prices from a small food manufacturer because the manufacturer depends heavily on that single buyer.",
+      "question": "What happens to a manufacturer's profit when the bargaining power of buyers is very high?"
     },
     {
-      "title": "Transaction Cost Economics",
-      "explanation": "A theory suggesting that companies choose how to organize economic activity—such as whether to make a product in-house or buy it from an outside supplier—based on the costs involved in making the transaction, including search, negotiation, and enforcement costs.",
-      "example": "A car maker might decide to buy tires from an external supplier because the market price is lower than the administrative cost of setting up their own tire factory.",
-      "question": "What is a primary decision that Transaction Cost Economics helps a company make?"
+      "title": "Satisficing",
+      "explanation": "A decision-making strategy that aims for a satisfactory or adequate result, rather than the optimal or best possible solution, to save time and effort.",
+      "example": "A product manager choosing the first software tool that meets all basic security requirements instead of testing every tool on the market.",
+      "question": "Why might a business leader choose satisficing instead of optimization?"
     }
   ],
   "quiz": [
     {
-      "question": "In the McKinsey 7S Framework, which of the following is classified as a 'Soft Element'?",
+      "question": "What is the main driver of the Flywheel Effect?",
       "options": [
-        "Strategy",
-        "Shared Values",
-        "Structure"
+        "Heavy upfront advertising spending",
+        "Small, compounding successes that build momentum",
+        "Sudden monopoly control of a market"
       ],
       "answer": 1
     },
     {
-      "question": "What is the primary goal of calculating the Economic Order Quantity (EOQ)?",
+      "question": "When buyers have high bargaining power, what can they typically demand?",
       "options": [
-        "To maximize sales revenue",
-        "To minimize total ordering and holding costs",
-        "To negotiate lower salaries for warehouse staff"
+        "Higher prices and lower quality",
+        "No changes to standard products",
+        "Lower prices and higher quality"
       ],
-      "answer": 1
+      "answer": 2
     },
     {
-      "question": "Transaction Cost Economics helps a firm decide whether to...",
+      "question": "What is the primary goal of satisficing?",
       "options": [
-        "make a product in-house or buy it from an outside supplier",
-        "raise prices during high market demand",
-        "issue new shares of stock or take a bank loan"
+        "Finding the absolute best solution in the world",
+        "Finding an adequate solution quickly",
+        "Eliminating all business competition"
       ],
-      "answer": 0
+      "answer": 1
     }
   ],
   "speaking": {
-    "task": "Choose a product your company makes or uses. Explain whether you should produce it in-house or buy it from an external supplier, using the ideas of transaction costs and alignment.",
+    "task": "Choose a product or service you use often. Explain how its company created a Flywheel Effect to grow their user base, identify who holds the strongest bargaining power in that industry, and describe a decision where the company likely used satisficing instead of waiting for perfection.",
     "points": [
-      "Identify the product and the current way it is sourced.",
-      "Describe the internal and external transaction costs involved.",
-      "Analyze how company structure and systems affect this decision.",
-      "Conclude with a final recommendation on whether to make or buy."
+      "Describe the product and the loop driving its Flywheel Effect.",
+      "Analyze the bargaining power of buyers versus suppliers in that market.",
+      "Provide an example of a good-enough decision (satisficing) the company likely made.",
+      "Keep your response clear and structured for two minutes."
     ]
   },
   "expressions": [
     {
-      "phrase": "Make or Buy",
-      "meaning": "The strategic decision between producing a good internally or purchasing it from an external supplier.",
-      "sentence": "The executive team held a meeting to discuss the make or buy decision for their new software component."
+      "phrase": "Move the needle",
+      "meaning": "To make a noticeable difference or measurable progress",
+      "sentence": "We need a new marketing strategy that will actually move the needle on our sales numbers."
     },
     {
-      "phrase": "Inventory Holding Cost",
-      "meaning": "The total cost associated with storing and keeping inventory over a specific period of time.",
-      "sentence": "By reducing our excess stock, we significantly lowered our annual inventory holding costs."
+      "phrase": "Low-hanging fruit",
+      "meaning": "Easy targets or goals that are simple to achieve",
+      "sentence": "Instead of targeting enterprise clients first, let's go after the low-hanging fruit in our existing customer base."
     },
     {
-      "phrase": "Organizational Alignment",
-      "meaning": "The degree to which all parts of a company work together to support its strategy and goals.",
-      "sentence": "Successful execution of the new business plan depends entirely on strong organizational alignment."
+      "phrase": "Core competency",
+      "meaning": "A defining capability that gives a company a competitive advantage",
+      "sentence": "Software development is the tech startup's core competency."
     }
   ],
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -120,6 +120,9 @@
     "Working Capital",
     "The McKinsey 7S Framework",
     "Economic Order Quantity (EOQ)",
-    "Transaction Cost Economics"
+    "Transaction Cost Economics",
+    "The Flywheel Effect",
+    "Bargaining Power of Buyers",
+    "Satisficing"
   ]
 }
