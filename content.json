@@ -1,80 +1,80 @@
 {
   "topics": [
     {
-      "title": "The Flywheel Effect",
-      "explanation": "A business concept where small successes build upon each other over time, gaining momentum until growth becomes self-sustaining and hard to stop.",
-      "example": "Amazon offers low prices, which attracts more customers, which attracts more third-party sellers, which lowers costs and allows for even lower prices.",
-      "question": "How does the Flywheel Effect impact long-term company growth?"
+      "title": "The Principal-Agent Problem",
+      "explanation": "This happens when the owner of a business (the principal) and the person hired to run it (the agent) have different goals. The agent might care more about their own bonus or comfort than making money for the owner.",
+      "example": "A CEO wants to take a risky gamble to boost next year's stock price for a quick bonus, while the shareholders want safe, steady growth over ten years.",
+      "question": "How can a company best solve the Principal-Agent Problem?"
     },
     {
-      "title": "Bargaining Power of Buyers",
-      "explanation": "A force from Porter's framework where powerful customers can drive down prices or demand higher quality, reducing industry profitability.",
-      "example": "A massive supermarket chain can demand lower wholesale prices from a small food manufacturer because the manufacturer depends heavily on that single buyer.",
-      "question": "What happens to a manufacturer's profit when the bargaining power of buyers is very high?"
+      "title": "The Pareto Principle",
+      "explanation": "Also known as the 80/20 rule, it states that roughly 80 percent of consequences come from 20 percent of the causes. In business, a small amount of effort or input usually drives most of the results.",
+      "example": "A software company realizes that 80 percent of its customer complaints come from just 20 percent of its product features.",
+      "question": "What does the Pareto Principle suggest about business inputs and outputs?"
     },
     {
-      "title": "Satisficing",
-      "explanation": "A decision-making strategy that aims for a satisfactory or adequate result, rather than the optimal or best possible solution, to save time and effort.",
-      "example": "A product manager choosing the first software tool that meets all basic security requirements instead of testing every tool on the market.",
-      "question": "Why might a business leader choose satisficing instead of optimization?"
+      "title": "The Balanced Scorecard",
+      "explanation": "A management tool that looks at a company's performance from four different perspectives: financial, customer, internal business processes, and learning and growth, rather than just looking at money.",
+      "example": "A retail store tracks not only its monthly sales profit, but also how long customers wait in line, how well employees are trained, and how fast online orders are packed.",
+      "question": "Why do companies use a Balanced Scorecard instead of only looking at financial profits?"
     }
   ],
   "quiz": [
     {
-      "question": "What is the main driver of the Flywheel Effect?",
+      "question": "In the Principal-Agent Problem, what is the main issue?",
       "options": [
-        "Heavy upfront advertising spending",
-        "Small, compounding successes that build momentum",
-        "Sudden monopoly control of a market"
+        "Employees work too many hours without overtime pay.",
+        "The goals of the business owners and the hired managers do not match.",
+        "Customers demand lower prices than the company can afford."
       ],
       "answer": 1
     },
     {
-      "question": "When buyers have high bargaining power, what can they typically demand?",
+      "question": "If a manager applies the Pareto Principle to sales, what should they expect?",
       "options": [
-        "Higher prices and lower quality",
-        "No changes to standard products",
-        "Lower prices and higher quality"
+        "All products will sell in equal amounts over time.",
+        "80 percent of sales will likely come from 20 percent of products or clients.",
+        "Profits will always equal 80 percent of total revenue."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following is NOT one of the four areas tracked in a Balanced Scorecard?",
+      "options": [
+        "Financial performance",
+        "Customer satisfaction",
+        "Competitor stock prices"
       ],
       "answer": 2
-    },
-    {
-      "question": "What is the primary goal of satisficing?",
-      "options": [
-        "Finding the absolute best solution in the world",
-        "Finding an adequate solution quickly",
-        "Eliminating all business competition"
-      ],
-      "answer": 1
     }
   ],
   "speaking": {
-    "task": "Choose a product or service you use often. Explain how its company created a Flywheel Effect to grow their user base, identify who holds the strongest bargaining power in that industry, and describe a decision where the company likely used satisficing instead of waiting for perfection.",
+    "task": "Imagine you are advising the board of a struggling hotel chain. Explain how you would use the Balanced Scorecard to fix their strategy, and mention how you would align manager incentives to avoid the Principal-Agent Problem. Speak for about 2 minutes.",
     "points": [
-      "Describe the product and the loop driving its Flywheel Effect.",
-      "Analyze the bargaining power of buyers versus suppliers in that market.",
-      "Provide an example of a good-enough decision (satisficing) the company likely made.",
-      "Keep your response clear and structured for two minutes."
+      "Define the four perspectives of the Balanced Scorecard for the hotel chain.",
+      "Explain specific metrics you would track for customers and internal processes.",
+      "Identify the potential conflict between the hotel owners and the local managers.",
+      "Propose a solution to align manager bonuses with long-term owner goals."
     ]
   },
   "expressions": [
     {
-      "phrase": "Move the needle",
-      "meaning": "To make a noticeable difference or measurable progress",
-      "sentence": "We need a new marketing strategy that will actually move the needle on our sales numbers."
+      "phrase": "Skin in the game",
+      "meaning": "Having personal risk or a personal stake in the success or failure of a decision.",
+      "sentence": "To fix the Principal-Agent Problem, the board insisted that the new CEO buy company stock so they had skin in the game."
     },
     {
       "phrase": "Low-hanging fruit",
-      "meaning": "Easy targets or goals that are simple to achieve",
-      "sentence": "Instead of targeting enterprise clients first, let's go after the low-hanging fruit in our existing customer base."
+      "meaning": "Easy targets or tasks that can be accomplished quickly and successfully.",
+      "sentence": "When applying the Pareto Principle to cost-cutting, we should always tackle the low-hanging fruit first."
     },
     {
-      "phrase": "Core competency",
-      "meaning": "A defining capability that gives a company a competitive advantage",
-      "sentence": "Software development is the tech startup's core competency."
+      "phrase": "Top-line growth",
+      "meaning": "An increase in gross sales or revenue before any costs or expenses are subtracted.",
+      "sentence": "The new product launch resulted in significant top-line growth, but profitability still lagged behind."
     }
   ],
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "past_topics": [
     "Network Effects",
     "Opportunity Cost",
@@ -123,6 +123,9 @@
     "Transaction Cost Economics",
     "The Flywheel Effect",
     "Bargaining Power of Buyers",
-    "Satisficing"
+    "Satisficing",
+    "The Principal-Agent Problem",
+    "The Pareto Principle",
+    "The Balanced Scorecard"
   ]
 }
